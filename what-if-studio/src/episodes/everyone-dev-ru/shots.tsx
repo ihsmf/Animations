@@ -341,7 +341,7 @@ export const S6: React.FC<ShotProps> = ({ t, len }) => {
       <Study t={t + 60} id="e6" />
       <Hero look={PIP} pose={{ ...pose, ...faceAt(t, [[0, 'happy'], [7, 'smug']]) }} rimId="rimR" shadow={0} />
       <Desk x0={560} x1={1360} y={700} lamp={false} />
-      <FloatLabel x={1300} y={470} t={t - 6} text="ПОБЕДА!" size={84} />
+      <FloatLabel x={1220} y={470} t={t - 6} text="ПОБЕДА!" size={84} />
       <Sparkle x={1190} y={600} t={t - 8} s={0.9} />
       <Foreground blur={10}>
         <path d="M 1500 1000 Q 1380 800 1430 600 Q 1470 800 1580 980 Z" fill="#0E1610" />
