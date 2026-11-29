@@ -1,0 +1,417 @@
+{
+ "slug": "everyone-dev",
+ "title": "WHAT IF EVERYONE MADE ROBLOX GAMES WITH AI?",
+ "fps": 30,
+ "total": 1359,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 29,
+   "t0": 0,
+   "t1": 29,
+   "line": "Monday. You"
+  },
+  {
+   "shot": "S2",
+   "a": 29,
+   "b": 81,
+   "t0": 0,
+   "t1": 52,
+   "line": "open Roblox Studio. You"
+  },
+  {
+   "shot": "S3",
+   "a": 81,
+   "b": 151,
+   "t0": 0,
+   "t1": 70,
+   "line": "type one sentence. Make me an obby."
+  },
+  {
+   "shot": "S4",
+   "a": 151,
+   "b": 212,
+   "t0": 0,
+   "t1": 61,
+   "line": "Ten seconds later, it's real. You"
+  },
+  {
+   "shot": "S5",
+   "a": 212,
+   "b": 235,
+   "t0": 0,
+   "t1": 23,
+   "line": "jump. You"
+  },
+  {
+   "shot": "S6",
+   "a": 235,
+   "b": 252,
+   "t0": 0,
+   "t1": 17,
+   "line": "win."
+  },
+  {
+   "shot": "S7",
+   "a": 252,
+   "b": 285,
+   "t0": 0,
+   "t1": 33,
+   "line": "Mo types too."
+  },
+  {
+   "shot": "S8",
+   "a": 285,
+   "b": 336,
+   "t0": 0,
+   "t1": 51,
+   "line": "Tycoon. Done. Your"
+  },
+  {
+   "shot": "S9",
+   "a": 336,
+   "b": 360,
+   "t0": 0,
+   "t1": 24,
+   "line": "sister types."
+  },
+  {
+   "shot": "S10",
+   "a": 360,
+   "b": 402,
+   "t0": 0,
+   "t1": 42,
+   "line": "Pet game. Done."
+  },
+  {
+   "shot": "S11",
+   "a": 402,
+   "b": 429,
+   "t0": 0,
+   "t1": 27,
+   "line": "Mum types."
+  },
+  {
+   "shot": "S12",
+   "a": 429,
+   "b": 484,
+   "t0": 0,
+   "t1": 55,
+   "line": "Recipe game. Done. By"
+  },
+  {
+   "shot": "S13",
+   "a": 484,
+   "b": 584,
+   "t0": 0,
+   "t1": 100,
+   "line": "Friday, everyone on Earth has built a Roblox game. The"
+  },
+  {
+   "shot": "S14",
+   "a": 584,
+   "b": 656,
+   "t0": 0,
+   "t1": 72,
+   "line": "front page? Ten million obbies. You"
+  },
+  {
+   "shot": "S15",
+   "a": 656,
+   "b": 734,
+   "t0": 0,
+   "t1": 78,
+   "line": "try one. Then another. Then another."
+  },
+  {
+   "shot": "S16",
+   "a": 734,
+   "b": 833,
+   "t0": 0,
+   "t1": 99,
+   "line": "What if everyone became a Roblox developer with AI?"
+  },
+  {
+   "shot": "S17",
+   "a": 833,
+   "b": 883,
+   "t0": 0,
+   "t1": 50,
+   "line": "Sounds amazing. But do"
+  },
+  {
+   "shot": "S18",
+   "a": 883,
+   "b": 985,
+   "t0": 0,
+   "t1": 102,
+   "line": "the math. Eight billion games. You play one a minute."
+  },
+  {
+   "shot": "S19",
+   "a": 985,
+   "b": 1085,
+   "t0": 0,
+   "t1": 100,
+   "line": "That's over fifteen thousand years just to try them all. That's real."
+  },
+  {
+   "shot": "S20",
+   "a": 1085,
+   "b": 1178,
+   "t0": 0,
+   "t1": 93,
+   "line": "And who's left to play? Nobody. Everyone's busy building."
+  },
+  {
+   "shot": "S21",
+   "a": 1178,
+   "b": 1287,
+   "t0": 0,
+   "t1": 109,
+   "line": "Except one account. Level one. No game. Just watching."
+  },
+  {
+   "shot": "S22",
+   "a": 1287,
+   "b": 1359,
+   "t0": 0,
+   "t1": 72,
+   "line": "Username: Suit."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "key": 14,
+   "len": 29,
+   "first": 0,
+   "line": "Monday. You",
+   "note": "Monday: Pip at the desk, laptop glowing; the lamp, the window at dusk"
+  },
+  {
+   "id": "S2",
+   "size": "macro insert",
+   "key": 24,
+   "len": 52,
+   "first": 29,
+   "line": "open Roblox Studio. You",
+   "note": "Roblox Studio opens on the empty baseplate"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 60,
+   "len": 70,
+   "first": 81,
+   "line": "type one sentence. Make me an obby.",
+   "note": "the Assistant box: 'make me an obby' types in"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 50,
+   "len": 61,
+   "first": 151,
+   "line": "Ten seconds later, it's real. You",
+   "note": "the obby builds itself, block by block, with the Assistant reply"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 18,
+   "len": 23,
+   "first": 212,
+   "line": "jump. You",
+   "note": "the avatar jumps, falls once (OOF), lands the stage"
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "key": 12,
+   "len": 17,
+   "first": 235,
+   "line": "win.",
+   "note": "Pip leans back, fists up: he won"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 30,
+   "len": 33,
+   "first": 252,
+   "line": "Mo types too.",
+   "note": "Mo on the bed with a laptop; clock stuck at 4:04"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "key": 24,
+   "len": 51,
+   "first": 285,
+   "line": "Tycoon. Done. Your",
+   "note": "Mo's tycoon: cash ticking, a REBIRTH button"
+  },
+  {
+   "id": "S9",
+   "size": "medium",
+   "key": 18,
+   "len": 24,
+   "first": 336,
+   "line": "sister types.",
+   "note": "the little sister at the island with a tablet"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "key": 24,
+   "len": 42,
+   "first": 360,
+   "line": "Pet game. Done.",
+   "note": "the pet egg hatches: Legendary 0.0001%"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 22,
+   "len": 27,
+   "first": 402,
+   "line": "Mum types.",
+   "note": "mum at the stove with a tablet"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "key": 30,
+   "len": 55,
+   "first": 429,
+   "line": "Recipe game. Done. By",
+   "note": "Grandma's Cookie Tycoon: a recipe card, a Play button"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 60,
+   "len": 100,
+   "first": 484,
+   "line": "Friday, everyone on Earth has built a Roblox game. The",
+   "note": "the whole city's windows fill with screen light, a sweep by Friday"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 50,
+   "len": 72,
+   "first": 584,
+   "line": "front page? Ten million obbies. You",
+   "note": "the front page: a wall of obby tiles, the count running up"
+  },
+  {
+   "id": "S15",
+   "size": "close-up",
+   "key": 40,
+   "len": 78,
+   "first": 656,
+   "line": "try one. Then another. Then another.",
+   "note": "Pip's face lit by the screen, flicking through games"
+  },
+  {
+   "id": "S16",
+   "size": "title, wide",
+   "key": 52,
+   "len": 99,
+   "first": 734,
+   "line": "What if everyone became a Roblox developer with AI?",
+   "note": "the premise over the city at dusk"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "key": 20,
+   "len": 50,
+   "first": 833,
+   "line": "Sounds amazing. But do",
+   "note": "Pip, thumbs up, smug: sounds amazing"
+  },
+  {
+   "id": "S18",
+   "size": "schematic",
+   "key": 60,
+   "len": 102,
+   "first": 883,
+   "line": "the math. Eight billion games. You play one a minute.",
+   "note": "8,000,000,000 games, 1 per minute"
+  },
+  {
+   "id": "S19",
+   "size": "schematic",
+   "key": 70,
+   "len": 100,
+   "first": 985,
+   "line": "That's over fifteen thousand years just to try them all. That's real.",
+   "note": "the years counting up to 15,220"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 40,
+   "len": 93,
+   "first": 1085,
+   "line": "And who's left to play? Nobody. Everyone's busy building.",
+   "note": "a class where every kid is bent over a laptop; nobody plays"
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "key": 100,
+   "len": 109,
+   "first": 1178,
+   "line": "Except one account. Level one. No game. Just watching.",
+   "note": "one account card in the dark: SUIT, Level 1, 0 games, just watching"
+  },
+  {
+   "id": "S22",
+   "size": "end card",
+   "key": 60,
+   "len": 72,
+   "first": 1287,
+   "line": "Username: Suit.",
+   "note": "USERNAME: SUIT, PART 1 OF 5"
+  }
+ ],
+ "fx": [
+  {
+   "kind": "flash",
+   "color": "#DDF2FF",
+   "o": 0.35,
+   "f": 161
+  },
+  {
+   "kind": "flash",
+   "color": "#FFF3DC",
+   "o": 0.4,
+   "f": 235
+  },
+  {
+   "kind": "flash",
+   "color": "#FFF3DC",
+   "f": 734
+  },
+  {
+   "kind": "flash",
+   "color": "#FF3344",
+   "o": 0.3,
+   "f": 1287
+  }
+ ],
+ "audio": {
+  "voice": "everyone-dev/voice.wav",
+  "sfx": "everyone-dev/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.5048,
+  "music": "everyone-dev/music.wav",
+  "musicVol": 0.2619
+ }
+}

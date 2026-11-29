@@ -1,0 +1,592 @@
+{
+ "id": "EveryoneDevRu",
+ "slug": "everyone-dev-ru",
+ "topic": "Что, если все станут разработчиками Roblox с помощью ИИ? (Часть 1 из 5: Запрос)",
+ "title": [
+  "ЧТО, ЕСЛИ ВСЕ СТАНУТ",
+  "РАЗРАБОТЧИКАМИ ROBLOX С ИИ?"
+ ],
+ "accent": "ROBLOX",
+ "power": {
+  "word": "one sentence",
+  "rule": "type one sentence into Roblox Studio and a finished game appears in seconds",
+  "look": "a glowing prompt box and a build-in of blocks; every screen on Earth lit"
+ },
+ "script": [
+  {
+   "beat": "1 cold open: Pip's demo",
+   "text": "Понедельник. Ты открываешь Роблокс Студио. Пишешь одно предложение: сделай мне обби. Через десять секунд всё готово. Прыжок. Победа."
+  },
+  {
+   "beat": "1 cold open: Mo, sister, mum",
+   "text": "Мо тоже пишет. Тайкун. Готово. Твоя сестра пишет. Игра про питомцев. Готово. Мама пишет. Игра с рецептами. Готово."
+  },
+  {
+   "beat": "1 cold open: everyone",
+   "text": "К пятнице все на Земле сделали свою игру в Роблокс. Главная страница? Десять миллионов обби. Заходишь в одну. Потом в другую. Потом в третью."
+  },
+  {
+   "beat": "2 the premise (title card)",
+   "text": "Что, если все станут разработчиками Роблокс с помощью ИИ? Звучит круто."
+  },
+  {
+   "beat": "4 the turn: the cost, one real fact",
+   "text": "Но давай посчитаем. Восемь миллиардов игр. По одной в минуту. Чтобы попробовать все, нужно больше пятнадцати тысяч лет. Это правда."
+  },
+  {
+   "beat": "5-7 the cliffhanger",
+   "text": "А кто будет играть? Никто. Все заняты стройкой. Кроме одного аккаунта. Первый уровень. Ни одной игры. Только наблюдает. Ник: Костюм."
+  }
+ ],
+ "science": [
+  {
+   "claim": "Восемь миллиардов игр, по одной в минуту, это больше пятнадцати тысяч лет.",
+   "working": "8,000,000,000 games x 1 minute = 8.0e9 minutes. A year is 365 x 24 x 60 = 525,600 minutes. 8.0e9 / 525,600 = 15,220 years (15,246 with leap days). Nonstop play, no sleep. 'Over fifteen thousand' holds either way.",
+   "source": "arithmetic; world population about 8.1 billion (UN World Population Prospects 2024)"
+  }
+ ],
+ "cast": [
+  "pipHood",
+  "mo",
+  "sis",
+  "mom",
+  "suit"
+ ],
+ "easter_eggs": [
+  "Studio title bar reads 'Place1'; baseplate with studs and a spawn pad",
+  "Assistant reply: 'Done! 100 stages. Added lava. You're welcome.'",
+  "The jump ends in an 'oof' (text + sound) before the win",
+  "Mo's tycoon has a REBIRTH button; the sister's egg is 'Legendary 0.0001%'",
+  "Front page tiles: 'Escape the Obby (FREE VIP)', 'Steal a Cookie', 'Grow a Cookie', 'Not Another Obby', one tile at '25.4M playing' (the real single-game record, Oct 2025)",
+  "Mo's bedroom clock stops on 4:04",
+  "Pip's laptop sticker reads 0.0038 (the DevEx rate in dollars per Robux)",
+  "The account card for Suit: Joined Day 1, Friends 0, Badges 1: 'Welcome'"
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "set": "study",
+   "key": 14,
+   "note": "Monday: Pip at the desk, laptop glowing; the lamp, the window at dusk"
+  },
+  {
+   "id": "S2",
+   "size": "macro insert",
+   "set": "screen",
+   "key": 24,
+   "note": "Roblox Studio opens on the empty baseplate"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "screen",
+   "key": 70,
+   "note": "the Assistant box: 'make me an obby' types in"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "screen",
+   "key": 50,
+   "note": "the obby builds itself, block by block, with the Assistant reply"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "set": "screen",
+   "key": 18,
+   "note": "the avatar jumps, falls once (OOF), lands the stage"
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "set": "study",
+   "key": 12,
+   "note": "Pip leans back, fists up: he won"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "set": "bedroom",
+   "key": 30,
+   "note": "Mo on the bed with a laptop; clock stuck at 4:04"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "set": "screen",
+   "key": 24,
+   "note": "Mo's tycoon: cash ticking, a REBIRTH button"
+  },
+  {
+   "id": "S9",
+   "size": "medium",
+   "set": "kitchen",
+   "key": 18,
+   "note": "the little sister at the island with a tablet"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "set": "screen",
+   "key": 52,
+   "note": "the pet egg hatches: Legendary 0.0001%"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "set": "kitchen",
+   "key": 22,
+   "note": "mum at the stove with a tablet"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "set": "screen",
+   "key": 46,
+   "note": "Grandma's Cookie Tycoon: a recipe card, a Play button"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "set": "rooftop",
+   "key": 70,
+   "note": "the whole city's windows fill with screen light, a sweep by Friday"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "set": "screen",
+   "key": 60,
+   "note": "the front page: a wall of obby tiles, the count running up"
+  },
+  {
+   "id": "S15",
+   "size": "close-up",
+   "set": "study",
+   "key": 60,
+   "note": "Pip's face lit by the screen, flicking through games"
+  },
+  {
+   "id": "S16",
+   "size": "title, wide",
+   "set": "rooftop",
+   "key": 70,
+   "note": "the premise over the city at dusk"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "set": "study",
+   "key": 20,
+   "note": "Pip, thumbs up, smug: sounds amazing"
+  },
+  {
+   "id": "S18",
+   "size": "schematic",
+   "set": "schematic",
+   "key": 80,
+   "note": "8,000,000,000 games, 1 per minute"
+  },
+  {
+   "id": "S19",
+   "size": "schematic",
+   "set": "schematic",
+   "key": 90,
+   "note": "the years counting up to 15,220"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "set": "classroom",
+   "key": 50,
+   "note": "a class where every kid is bent over a laptop; nobody plays"
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "set": "screen",
+   "key": 120,
+   "note": "one account card in the dark: SUIT, Level 1, 0 games, just watching"
+  },
+  {
+   "id": "S22",
+   "size": "end card",
+   "set": "screen",
+   "key": 50,
+   "note": "USERNAME: SUIT, PART 1 OF 5"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "Понедельник"
+  },
+  {
+   "shot": "S2",
+   "at": "открываешь"
+  },
+  {
+   "shot": "S3",
+   "at": "Пишешь"
+  },
+  {
+   "shot": "S4",
+   "at": "Через"
+  },
+  {
+   "shot": "S5",
+   "at": "Прыжок"
+  },
+  {
+   "shot": "S6",
+   "at": "Победа"
+  },
+  {
+   "shot": "S7",
+   "at": "Мо"
+  },
+  {
+   "shot": "S8",
+   "at": "Тайкун"
+  },
+  {
+   "shot": "S9",
+   "at": "сестра"
+  },
+  {
+   "shot": "S10",
+   "at": "Игра"
+  },
+  {
+   "shot": "S11",
+   "at": "Мама"
+  },
+  {
+   "shot": "S12",
+   "at": "рецептами"
+  },
+  {
+   "shot": "S13",
+   "at": "пятнице"
+  },
+  {
+   "shot": "S14",
+   "at": "Главная"
+  },
+  {
+   "shot": "S15",
+   "at": "Заходишь"
+  },
+  {
+   "shot": "S16",
+   "at": "Что"
+  },
+  {
+   "shot": "S17",
+   "at": "Звучит"
+  },
+  {
+   "shot": "S18",
+   "at": "посчитаем"
+  },
+  {
+   "shot": "S19",
+   "at": "Чтобы"
+  },
+  {
+   "shot": "S20",
+   "at": "кто"
+  },
+  {
+   "shot": "S21",
+   "at": "Кроме"
+  },
+  {
+   "shot": "S22",
+   "at": "Ник"
+  }
+ ],
+ "tail": 1.0,
+ "fx": [
+  {
+   "at": "S4+10",
+   "kind": "flash",
+   "color": "#DDF2FF",
+   "o": 0.35
+  },
+  {
+   "at": "S6",
+   "kind": "flash",
+   "color": "#FFF3DC",
+   "o": 0.4
+  },
+  {
+   "at": "S16",
+   "kind": "flash",
+   "color": "#FFF3DC"
+  },
+  {
+   "at": "S22",
+   "kind": "flash",
+   "color": "#FF3344",
+   "o": 0.3
+  }
+ ],
+ "sound": {
+  "clips": {
+   "room_tone": [
+    "quiet indoor room tone in the evening, faint distant city hum, no voices",
+    12.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "title_boom": [
+    "a cinematic whoosh rising into a deep boom impact",
+    1.6
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "keyboard_type": [
+    "fast typing on a laptop keyboard, soft clicks, short burst",
+    1.5
+   ],
+   "ui_open": [
+    "a soft digital window opening whoosh with a gentle startup chime, short",
+    0.8
+   ],
+   "build_pop": [
+    "many colourful toy blocks popping into place one after another, quick and satisfying, cartoon",
+    1.6
+   ],
+   "jump_boing": [
+    "a cartoon jump boing, short and springy",
+    0.5
+   ],
+   "oof": [
+    "a short low-pitched video game character grunt 'oof' as it falls, blocky, cartoon, short",
+    0.5
+   ],
+   "win_jingle": [
+    "a bright short arcade victory jingle, cheerful",
+    0.9
+   ],
+   "cash": [
+    "a cash register ka-ching with coins, short and bright",
+    0.7
+   ],
+   "egg_hatch": [
+    "an egg cracking open with a magical sparkle and a cute squeak, cartoon",
+    1.0
+   ],
+   "screens_on": [
+    "a rising soft electronic shimmer as thousands of screens power on, digital hum building",
+    3.0
+   ],
+   "music": [
+    "upbeat quirky background music with pizzicato strings and light synth plucks, curious and playful, 120 bpm, no vocals",
+    26.0
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "room_tone",
+    0.12,
+    "onset",
+    "S7"
+   ],
+   [
+    "S2+6",
+    "ui_open",
+    0.2
+   ],
+   [
+    "S3+48",
+    "keyboard_type",
+    0.16
+   ],
+   [
+    "S3+74",
+    "pop",
+    0.25
+   ],
+   [
+    "S4+10",
+    "build_pop",
+    0.22
+   ],
+   [
+    "S4+52",
+    "sparkle",
+    0.2
+   ],
+   [
+    "S5",
+    "jump_boing",
+    0.12
+   ],
+   [
+    "S5+16",
+    "oof",
+    0.3
+   ],
+   [
+    "S6+17",
+    "win_jingle",
+    0.22,
+    "onset",
+    "S7+6"
+   ],
+   [
+    "S8+42",
+    "cash",
+    0.3
+   ],
+   [
+    "S10+33",
+    "egg_hatch",
+    0.4
+   ],
+   [
+    "S12+44",
+    "pop",
+    0.3
+   ],
+   [
+    "S13+4",
+    "screens_on",
+    0.1,
+    "onset",
+    "S15"
+   ],
+   [
+    "S14+4",
+    "counter_tick",
+    0.14,
+    "onset",
+    "S15"
+   ],
+   [
+    "S15",
+    "pop",
+    0.12
+   ],
+   [
+    "S15+44",
+    "pop",
+    0.12
+   ],
+   [
+    "S15+76",
+    "pop",
+    0.12
+   ],
+   [
+    "S16",
+    "title_boom",
+    0.35,
+    "peak"
+   ],
+   [
+    "S16+30",
+    "roof_wind",
+    0.07,
+    "onset",
+    "S18"
+   ],
+   [
+    "S18+14",
+    "counter_tick",
+    0.14,
+    "onset",
+    "S19"
+   ],
+   [
+    "S19+16",
+    "counter_tick",
+    0.14,
+    "onset",
+    "S20"
+   ],
+   [
+    "S20",
+    "keyboard_type",
+    0.12
+   ],
+   [
+    "S20+52",
+    "keyboard_type",
+    0.12
+   ],
+   [
+    "S21-8",
+    "drone_hit",
+    0.2
+   ],
+   [
+    "S21+20",
+    "pop",
+    0.08
+   ],
+   [
+    "S21+50",
+    "pop",
+    0.08
+   ],
+   [
+    "S21+72",
+    "pop",
+    0.08
+   ],
+   [
+    "S22+36",
+    "title_boom",
+    0.35,
+    "peak"
+   ]
+  ],
+  "repeats": [],
+  "music": {
+   "clip": "music",
+   "until": "S16"
+  },
+  "levels": {
+   "sfx_lu": -3.5,
+   "music_lu": -9.5
+  }
+ },
+ "voice": {
+  "id": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ },
+ "gaps": {
+  "word": 0.1,
+  "comma": 0.15,
+  "sentence": 0.2,
+  "question": 0.32
+ }
+}
