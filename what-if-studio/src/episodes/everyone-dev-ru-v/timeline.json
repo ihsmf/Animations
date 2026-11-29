@@ -1,0 +1,417 @@
+{
+ "slug": "everyone-dev-ru-v",
+ "title": "ЧТО, ЕСЛИ ВСЕ СТАНУТ РАЗРАБОТЧИКАМИ ROBLOX С ИИ?",
+ "fps": 30,
+ "total": 1444,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 31,
+   "t0": 0,
+   "t1": 31,
+   "line": "Понедельник. Ты"
+  },
+  {
+   "shot": "S2",
+   "a": 31,
+   "b": 76,
+   "t0": 0,
+   "t1": 45,
+   "line": "открываешь Роблокс Студио."
+  },
+  {
+   "shot": "S3",
+   "a": 76,
+   "b": 156,
+   "t0": 0,
+   "t1": 80,
+   "line": "Пишешь одно предложение: сделай мне обби."
+  },
+  {
+   "shot": "S4",
+   "a": 156,
+   "b": 210,
+   "t0": 0,
+   "t1": 54,
+   "line": "Через десять секунд всё готово."
+  },
+  {
+   "shot": "S5",
+   "a": 210,
+   "b": 231,
+   "t0": 0,
+   "t1": 21,
+   "line": "Прыжок."
+  },
+  {
+   "shot": "S6",
+   "a": 231,
+   "b": 252,
+   "t0": 0,
+   "t1": 21,
+   "line": "Победа."
+  },
+  {
+   "shot": "S7",
+   "a": 252,
+   "b": 287,
+   "t0": 0,
+   "t1": 35,
+   "line": "Мо тоже пишет."
+  },
+  {
+   "shot": "S8",
+   "a": 287,
+   "b": 341,
+   "t0": 0,
+   "t1": 54,
+   "line": "Тайкун. Готово. Твоя"
+  },
+  {
+   "shot": "S9",
+   "a": 341,
+   "b": 370,
+   "t0": 0,
+   "t1": 29,
+   "line": "сестра пишет."
+  },
+  {
+   "shot": "S10",
+   "a": 370,
+   "b": 427,
+   "t0": 0,
+   "t1": 57,
+   "line": "Игра про питомцев. Готово."
+  },
+  {
+   "shot": "S11",
+   "a": 427,
+   "b": 467,
+   "t0": 0,
+   "t1": 40,
+   "line": "Мама пишет. Игра"
+  },
+  {
+   "shot": "S12",
+   "a": 467,
+   "b": 517,
+   "t0": 0,
+   "t1": 50,
+   "line": "с рецептами. Готово."
+  },
+  {
+   "shot": "S13",
+   "a": 517,
+   "b": 607,
+   "t0": 0,
+   "t1": 90,
+   "line": "К пятнице все на Земле сделали свою игру в Роблокс."
+  },
+  {
+   "shot": "S14",
+   "a": 607,
+   "b": 691,
+   "t0": 0,
+   "t1": 84,
+   "line": "Главная страница? Десять миллионов обби."
+  },
+  {
+   "shot": "S15",
+   "a": 691,
+   "b": 787,
+   "t0": 0,
+   "t1": 96,
+   "line": "Заходишь в одну. Потом в другую. Потом в третью."
+  },
+  {
+   "shot": "S16",
+   "a": 787,
+   "b": 889,
+   "t0": 0,
+   "t1": 102,
+   "line": "Что, если все станут разработчиками Роблокс с помощью ИИ?"
+  },
+  {
+   "shot": "S17",
+   "a": 889,
+   "b": 930,
+   "t0": 0,
+   "t1": 41,
+   "line": "Звучит круто. Но давай"
+  },
+  {
+   "shot": "S18",
+   "a": 930,
+   "b": 1033,
+   "t0": 0,
+   "t1": 103,
+   "line": "посчитаем. Восемь миллиардов игр. По одной в минуту."
+  },
+  {
+   "shot": "S19",
+   "a": 1033,
+   "b": 1159,
+   "t0": 0,
+   "t1": 126,
+   "line": "Чтобы попробовать все, нужно больше пятнадцати тысяч лет. Это правда."
+  },
+  {
+   "shot": "S20",
+   "a": 1159,
+   "b": 1251,
+   "t0": 0,
+   "t1": 92,
+   "line": "А кто будет играть? Никто. Все заняты стройкой."
+  },
+  {
+   "shot": "S21",
+   "a": 1251,
+   "b": 1384,
+   "t0": 0,
+   "t1": 133,
+   "line": "Кроме одного аккаунта. Первый уровень. Ни одной игры. Только наблюдает."
+  },
+  {
+   "shot": "S22",
+   "a": 1384,
+   "b": 1444,
+   "t0": 0,
+   "t1": 60,
+   "line": "Ник: Костюм."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "key": 14,
+   "len": 31,
+   "first": 0,
+   "line": "Понедельник. Ты",
+   "note": "Monday: Pip at the desk, laptop glowing; the lamp, the window at dusk"
+  },
+  {
+   "id": "S2",
+   "size": "macro insert",
+   "key": 24,
+   "len": 45,
+   "first": 31,
+   "line": "открываешь Роблокс Студио.",
+   "note": "Roblox Studio opens on the empty baseplate"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 70,
+   "len": 80,
+   "first": 76,
+   "line": "Пишешь одно предложение: сделай мне обби.",
+   "note": "the Assistant box: 'make me an obby' types in"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 50,
+   "len": 54,
+   "first": 156,
+   "line": "Через десять секунд всё готово.",
+   "note": "the obby builds itself, block by block, with the Assistant reply"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 18,
+   "len": 21,
+   "first": 210,
+   "line": "Прыжок.",
+   "note": "the avatar jumps, falls once (OOF), lands the stage"
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "key": 12,
+   "len": 21,
+   "first": 231,
+   "line": "Победа.",
+   "note": "Pip leans back, fists up: he won"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 30,
+   "len": 35,
+   "first": 252,
+   "line": "Мо тоже пишет.",
+   "note": "Mo on the bed with a laptop; clock stuck at 4:04"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "key": 24,
+   "len": 54,
+   "first": 287,
+   "line": "Тайкун. Готово. Твоя",
+   "note": "Mo's tycoon: cash ticking, a REBIRTH button"
+  },
+  {
+   "id": "S9",
+   "size": "medium",
+   "key": 18,
+   "len": 29,
+   "first": 341,
+   "line": "сестра пишет.",
+   "note": "the little sister at the island with a tablet"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "key": 52,
+   "len": 57,
+   "first": 370,
+   "line": "Игра про питомцев. Готово.",
+   "note": "the pet egg hatches: Legendary 0.0001%"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 22,
+   "len": 40,
+   "first": 427,
+   "line": "Мама пишет. Игра",
+   "note": "mum at the stove with a tablet"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "key": 46,
+   "len": 50,
+   "first": 467,
+   "line": "с рецептами. Готово.",
+   "note": "Grandma's Cookie Tycoon: a recipe card, a Play button"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 70,
+   "len": 90,
+   "first": 517,
+   "line": "К пятнице все на Земле сделали свою игру в Роблокс.",
+   "note": "the whole city's windows fill with screen light, a sweep by Friday"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 60,
+   "len": 84,
+   "first": 607,
+   "line": "Главная страница? Десять миллионов обби.",
+   "note": "the front page: a wall of obby tiles, the count running up"
+  },
+  {
+   "id": "S15",
+   "size": "close-up",
+   "key": 60,
+   "len": 96,
+   "first": 691,
+   "line": "Заходишь в одну. Потом в другую. Потом в третью.",
+   "note": "Pip's face lit by the screen, flicking through games"
+  },
+  {
+   "id": "S16",
+   "size": "title, wide",
+   "key": 70,
+   "len": 102,
+   "first": 787,
+   "line": "Что, если все станут разработчиками Роблокс с помощью ИИ?",
+   "note": "the premise over the city at dusk"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "key": 20,
+   "len": 41,
+   "first": 889,
+   "line": "Звучит круто. Но давай",
+   "note": "Pip, thumbs up, smug: sounds amazing"
+  },
+  {
+   "id": "S18",
+   "size": "schematic",
+   "key": 80,
+   "len": 103,
+   "first": 930,
+   "line": "посчитаем. Восемь миллиардов игр. По одной в минуту.",
+   "note": "8,000,000,000 games, 1 per minute"
+  },
+  {
+   "id": "S19",
+   "size": "schematic",
+   "key": 90,
+   "len": 126,
+   "first": 1033,
+   "line": "Чтобы попробовать все, нужно больше пятнадцати тысяч лет. Это правда.",
+   "note": "the years counting up to 15,220"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 50,
+   "len": 92,
+   "first": 1159,
+   "line": "А кто будет играть? Никто. Все заняты стройкой.",
+   "note": "a class where every kid is bent over a laptop; nobody plays"
+  },
+  {
+   "id": "S21",
+   "size": "insert",
+   "key": 120,
+   "len": 133,
+   "first": 1251,
+   "line": "Кроме одного аккаунта. Первый уровень. Ни одной игры. Только наблюдает.",
+   "note": "one account card in the dark: SUIT, Level 1, 0 games, just watching"
+  },
+  {
+   "id": "S22",
+   "size": "end card",
+   "key": 50,
+   "len": 60,
+   "first": 1384,
+   "line": "Ник: Костюм.",
+   "note": "USERNAME: SUIT, PART 1 OF 5"
+  }
+ ],
+ "fx": [
+  {
+   "kind": "flash",
+   "color": "#DDF2FF",
+   "o": 0.35,
+   "f": 166
+  },
+  {
+   "kind": "flash",
+   "color": "#FFF3DC",
+   "o": 0.4,
+   "f": 231
+  },
+  {
+   "kind": "flash",
+   "color": "#FFF3DC",
+   "f": 787
+  },
+  {
+   "kind": "flash",
+   "color": "#FF3344",
+   "o": 0.3,
+   "f": 1384
+  }
+ ],
+ "audio": {
+  "voice": "everyone-dev-ru/voice.wav",
+  "sfx": "everyone-dev-ru/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.5106,
+  "music": "everyone-dev-ru/music.wav",
+  "musicVol": 0.2619
+ }
+}

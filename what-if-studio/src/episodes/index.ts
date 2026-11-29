@@ -3,5 +3,6 @@ import { rewind } from './rewind';
 import { copyPaste } from './copy-paste';
 import { everyoneDev } from './everyone-dev';
 import { everyoneDevRu } from './everyone-dev-ru';
+import { everyoneDevRuV } from './everyone-dev-ru-v';
 
-export const EPISODES = [rewind, copyPaste, everyoneDev, everyoneDevRu];
+export const EPISODES = [rewind, copyPaste, everyoneDev, everyoneDevRu, everyoneDevRuV];

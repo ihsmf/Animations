@@ -16,14 +16,14 @@ const SIS = LOOKS.sis;
 const MOM = LOOKS.mom;
 const SUIT = LOOKS.suit;
 const BLUE = '#0D99FF';
-const UI = { bg: '#15161A', panel: '#24262C', panel2: '#2E3138', line: '#3B3F48', text: '#DDE1EA', dim: '#8C93A3', blue: BLUE, green: '#3DDC84', orange: '#FFB454', red: '#FF5A5F' };
-const RAINBOW = ['#E8554E', '#F2994A', '#F2C94C', '#4CAF6A', '#3E8EDE', '#9B6BDF'];
-const F = FONT.ui;
+export const UI = { bg: '#15161A', panel: '#24262C', panel2: '#2E3138', line: '#3B3F48', text: '#DDE1EA', dim: '#8C93A3', blue: BLUE, green: '#3DDC84', orange: '#FFB454', red: '#FF5A5F' };
+export const RAINBOW = ['#E8554E', '#F2994A', '#F2C94C', '#4CAF6A', '#3E8EDE', '#9B6BDF'];
+export const F = FONT.ui;
 
 // ---------------------------------------------------------------------------------------------------------------
 // shared drawing: laptop screens, the Studio window, the obby, tiny avatars
 // ---------------------------------------------------------------------------------------------------------------
-const Txt: React.FC<{ x: number; y: number; s?: number; c?: string; a?: 'start' | 'middle' | 'end'; w?: number; o?: number; children: React.ReactNode }> = ({ x, y, s = 28, c = UI.text, a = 'start', w = 500, o = 1, children }) => (
+export const Txt: React.FC<{ x: number; y: number; s?: number; c?: string; a?: 'start' | 'middle' | 'end'; w?: number; o?: number; children: React.ReactNode }> = ({ x, y, s = 28, c = UI.text, a = 'start', w = 500, o = 1, children }) => (
   <text x={x} y={y} fontFamily={F} fontSize={s} fill={c} textAnchor={a} opacity={o} textLength={undefined} style={{ maxWidth: w }}>
     {children}
   </text>
@@ -49,7 +49,7 @@ const Screen: React.FC<{ t: number; id: string; zoom?: number; cx?: number; cy?:
   </g>
 );
 
-const Block: React.FC<{ x: number; y: number; w?: number; h?: number; d?: number; c: string; o?: number }> = ({ x, y, w = 120, h = 30, d = 60, c, o = 1 }) => (
+export const Block: React.FC<{ x: number; y: number; w?: number; h?: number; d?: number; c: string; o?: number }> = ({ x, y, w = 120, h = 30, d = 60, c, o = 1 }) => (
   <g opacity={o}>
     <path d={`M ${x + w} ${y} L ${x + w + d * 0.5} ${y - d * 0.4} L ${x + w + d * 0.5} ${y - d * 0.4 + h} L ${x + w} ${y + h} Z`} fill={c} />
     <path d={`M ${x + w} ${y} L ${x + w + d * 0.5} ${y - d * 0.4} L ${x + w + d * 0.5} ${y - d * 0.4 + h} L ${x + w} ${y + h} Z`} fill="#000" opacity={0.32} />
@@ -64,11 +64,11 @@ const Block: React.FC<{ x: number; y: number; w?: number; h?: number; d?: number
   </g>
 );
 
-const OBBY = Array.from({ length: 12 }).map((_, i) => ({ x: 110 + i * 82, y: 640 - i * 34, c: RAINBOW[i % 6], lava: i === 3 }));
-const topOf = (i: number) => ({ x: OBBY[i].x + 60 + 15, y: OBBY[i].y - 12 });
+export const OBBY = Array.from({ length: 12 }).map((_, i) => ({ x: 110 + i * 82, y: 640 - i * 34, c: RAINBOW[i % 6], lava: i === 3 }));
+export const topOf = (i: number) => ({ x: OBBY[i].x + 60 + 15, y: OBBY[i].y - 12 });
 
 /** A tiny avatar of our own: a round head, a dark hoodie, mustard strings. (x, y) is between its feet. */
-const Mini: React.FC<{ x: number; y: number; s?: number; o?: number; run?: number; arms?: number }> = ({ x, y, s = 1, o = 1, run = 0, arms = 0 }) => (
+export const Mini: React.FC<{ x: number; y: number; s?: number; o?: number; run?: number; arms?: number }> = ({ x, y, s = 1, o = 1, run = 0, arms = 0 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`} opacity={o}>
     <ellipse cx={0} cy={2} rx={20} ry={6} fill="#000" opacity={0.3} />
     <rect x={-12} y={-30} width={9} height={30 + run * 4} rx={4} fill="#2E2B3D" stroke="#121019" strokeWidth={2.5} />
@@ -83,7 +83,7 @@ const Mini: React.FC<{ x: number; y: number; s?: number; o?: number; run?: numbe
 );
 
 /** The game viewport (1080 x 760): sky, baseplate with studs, the obby building in (`built` blocks), lava, flag, sign. */
-const Viewport: React.FC<{ t: number; built: number; id: string; avatar?: React.ReactNode; fall?: number }> = ({ t, built, id, avatar }) => (
+export const Viewport: React.FC<{ t: number; built: number; id: string; avatar?: React.ReactNode; fall?: number }> = ({ t, built, id, avatar }) => (
   <g>
     <defs>
       <linearGradient id={`${id}sky`} x1="0" y1="0" x2="0" y2="1">
@@ -294,7 +294,7 @@ export const S4: React.FC<ShotProps> = ({ t, len }) => {
 // ---------------------------------------------------------------------------------------------------------------
 // S5: you jump: the avatar hops the stages and falls once into the lava (OOF)
 // ---------------------------------------------------------------------------------------------------------------
-const hop = (a: { x: number; y: number }, b: { x: number; y: number }, p: number, h = 70) => ({ x: a.x + (b.x - a.x) * p, y: a.y + (b.y - a.y) * p - Math.sin(Math.PI * p) * h });
+export const hop = (a: { x: number; y: number }, b: { x: number; y: number }, p: number, h = 70) => ({ x: a.x + (b.x - a.x) * p, y: a.y + (b.y - a.y) * p - Math.sin(Math.PI * p) * h });
 export const S5: React.FC<ShotProps> = ({ t, len }) => {
   let pos = topOf(0);
   let o = 1;
