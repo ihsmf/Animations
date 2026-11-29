@@ -12,7 +12,7 @@ import { createRequire } from 'node:module';
 const require = createRequire(path.resolve('package.json'));
 const { bundle } = require('@remotion/bundler');
 const { renderStill, selectComposition } = require('@remotion/renderer');
-const BROWSER = '/opt/pw-browsers/chromium';
+const BROWSER = '/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell';
 
 const args = process.argv.slice(2);
 const slug = args[0];
