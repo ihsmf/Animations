@@ -1,0 +1,603 @@
+{
+ "id": "EveryoneDev4RuV",
+ "slug": "everyone-dev-4-ru-v",
+ "topic": "Что, если все станут разработчиками Roblox с помощью ИИ? (Часть 4 из 5: Сестрёнка)",
+ "title": [
+  "ЧАСТЬ 4 ИЗ 5",
+  "СЕСТРЁНКА"
+ ],
+ "accent": "ЗОЛОТАЯ",
+ "power": {
+  "word": "one sentence",
+  "rule": "type one sentence into Roblox Studio and a finished game appears in seconds",
+  "look": "a glowing prompt box and a build-in of blocks; every screen on Earth lit"
+ },
+ "script": [
+  {
+   "beat": "0 hook: flash-forward",
+   "text": "[whispers] Сестра плачет. Её игру только что украли. За четыре секунды."
+  },
+  {
+   "beat": "0b recap: parts 1-3",
+   "text": "[serious] Четвёртая часть. Если ты здесь впервые: обби за десять секунд, сто четырнадцать долларов за ночь, и контракт с твоей подписью. Дата: сегодня."
+  },
+  {
+   "beat": "1 the little sister",
+   "text": "[excited] Сестре девять лет. Она сделала игру про собачку. К утру в неё играет миллион человек."
+  },
+  {
+   "beat": "4 the turn: copy in seconds, one real fact",
+   "text": "[dramatic] И появляется копия. Та же собачка, тот же мир, но от Костюма. ИИ сделал её модель за секунды. В Роблоксе трёхмерную модель по тексту создают за секунды, это правда."
+  },
+  {
+   "beat": "6 the moral choice",
+   "text": "[sad] Сестра плачет: они украли мою игру! Мама просит подписать контракт. Это единственный способ всё остановить."
+  },
+  {
+   "beat": "7 the cliffhanger",
+   "text": "[whispers] Ты рвёшь договор. Костюм улыбается и открывает ноутбук. Там все твои аккаунты. Все до одного. И создатель у каждого один. Ты."
+  }
+ ],
+ "science": [
+  {
+   "claim": "В Roblox трёхмерную модель по текстовому описанию создают за секунды.",
+   "working": "Roblox Cube 3D (март 2025): в Assistant команда вроде «/generate a motorcycle» создаёт 3D-меш; в официальном описании «within seconds». Модель Cube 3D: 1,8 млрд параметров, обучена на 1,5 млн 3D-ассетов.",
+   "source": "Roblox Newsroom, Introducing Roblox Cube (corp.roblox.com/newsroom/2025/03/introducing-roblox-cube)"
+  }
+ ],
+ "cast": [
+  "pipHood",
+  "mo",
+  "sis",
+  "mom",
+  "suit"
+ ],
+ "easter_eggs": [
+  "Лента копирует хит: «Укради печеньку», «Вырасти печеньку», «Укради вырощенную печеньку»",
+  "Курс вывода 0,0038 доллара за Robux на наклейке из части 1 теперь в расчёте",
+  "В карточке Костюма: «Создатель: ты»"
+ ],
+ "shots": [
+  {
+   "id": "H1",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 50,
+   "note": "хук: сестра плачет"
+  },
+  {
+   "id": "H2",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 30,
+   "note": "хук: копия за 4 секунды"
+  },
+  {
+   "id": "R0",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 60,
+   "note": "ЧАСТЬ 4: продолжение истории"
+  },
+  {
+   "id": "R1",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 24,
+   "note": "ЧАСТЬ 1: обби за 10 секунд"
+  },
+  {
+   "id": "R2",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 30,
+   "note": "ЧАСТЬ 2: $114 за ночь"
+  },
+  {
+   "id": "R3",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 70,
+   "note": "ЧАСТЬ 3: контракт, дата: сегодня"
+  },
+  {
+   "id": "S1",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 40,
+   "note": "Сестре девять лет"
+  },
+  {
+   "id": "S2",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 30,
+   "note": "она сделала игру про собачку"
+  },
+  {
+   "id": "S3",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 55,
+   "note": "миллион игроков"
+  },
+  {
+   "id": "S4",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 60,
+   "note": "появляется копия"
+  },
+  {
+   "id": "S5",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 20,
+   "note": "копия от Костюма"
+  },
+  {
+   "id": "S6",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 70,
+   "note": "ИИ сделал модель за секунды"
+  },
+  {
+   "id": "S7",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 50,
+   "note": "3D-модель по тексту за секунды"
+  },
+  {
+   "id": "S8",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 20,
+   "note": "это правда"
+  },
+  {
+   "id": "S9",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 60,
+   "note": "они украли мою игру"
+  },
+  {
+   "id": "S10",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 40,
+   "note": "мама просит подписать"
+  },
+  {
+   "id": "S11",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 60,
+   "note": "Pip колеблется"
+  },
+  {
+   "id": "S12",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 20,
+   "note": "рвёшь договор"
+  },
+  {
+   "id": "S13",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 30,
+   "note": "Костюм улыбается"
+  },
+  {
+   "id": "S14",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 40,
+   "note": "ноутбук открывается"
+  },
+  {
+   "id": "S15",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 40,
+   "note": "все твои аккаунты"
+  },
+  {
+   "id": "S16",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 62,
+   "note": "создатель у каждого один: ТЫ"
+  },
+  {
+   "id": "S17",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 60,
+   "note": "часть 4 из 5, дальше финал"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "H1",
+   "at": "Сестра"
+  },
+  {
+   "shot": "H2",
+   "at": "За"
+  },
+  {
+   "shot": "R0",
+   "at": "Четвёртая"
+  },
+  {
+   "shot": "R1",
+   "at": "обби"
+  },
+  {
+   "shot": "R2",
+   "at": "сто"
+  },
+  {
+   "shot": "R3",
+   "at": "контракт"
+  },
+  {
+   "shot": "S1",
+   "at": "Сестре"
+  },
+  {
+   "shot": "S2",
+   "at": "сделала"
+  },
+  {
+   "shot": "S3",
+   "at": "К"
+  },
+  {
+   "shot": "S4",
+   "at": "появляется"
+  },
+  {
+   "shot": "S5",
+   "at": "но"
+  },
+  {
+   "shot": "S6",
+   "at": "ИИ"
+  },
+  {
+   "shot": "S7",
+   "at": "трёхмерную"
+  },
+  {
+   "shot": "S8",
+   "at": "это"
+  },
+  {
+   "shot": "S9",
+   "at": "Сестра"
+  },
+  {
+   "shot": "S10",
+   "at": "Мама"
+  },
+  {
+   "shot": "S11",
+   "at": "Это"
+  },
+  {
+   "shot": "S12",
+   "at": "рвёшь"
+  },
+  {
+   "shot": "S13",
+   "at": "Костюм"
+  },
+  {
+   "shot": "S14",
+   "at": "открывает"
+  },
+  {
+   "shot": "S15",
+   "at": "аккаунты"
+  },
+  {
+   "shot": "S16",
+   "at": "создатель"
+  },
+  {
+   "shot": "S17",
+   "at": "Ты+20"
+  }
+ ],
+ "tail": 2.6,
+ "fx": [
+  {
+   "at": "H1",
+   "kind": "flash",
+   "color": "#7FD4FF",
+   "o": 0.25
+  },
+  {
+   "at": "H2",
+   "kind": "flash",
+   "color": "#FF3344",
+   "o": 0.4
+  },
+  {
+   "at": "R0",
+   "kind": "flash",
+   "color": "#FFF3DC",
+   "o": 0.45
+  },
+  {
+   "at": "S4",
+   "kind": "flash",
+   "color": "#FF3344",
+   "o": 0.35
+  },
+  {
+   "at": "S9",
+   "kind": "flash",
+   "color": "#7FD4FF",
+   "o": 0.2
+  },
+  {
+   "at": "S12",
+   "kind": "flash",
+   "color": "#FFFFFF",
+   "o": 0.6
+  },
+  {
+   "at": "S12",
+   "kind": "shake",
+   "len": 8,
+   "amp": 14
+  },
+  {
+   "at": "S16+48",
+   "kind": "flash",
+   "color": "#FF3344",
+   "o": 0.5
+  },
+  {
+   "at": "S16+48",
+   "kind": "shake",
+   "len": 10,
+   "amp": 14
+  }
+ ],
+ "voice": {
+  "id": "IKne3meq5aSn9XLyUdCD",
+  "model": "eleven_v3",
+  "settings": {
+   "stability": 0.25,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "use_speaker_boost": true
+  }
+ },
+ "gaps": {
+  "word": 0.09,
+  "comma": 0.12,
+  "sentence": 0.16,
+  "question": 0.3
+ },
+ "format": "vertical 1080x1920 (9:16), v2: hook, subtitles, callouts, v3 voice",
+ "sound": {
+  "clips": {
+   "room_tone": [
+    "quiet indoor room tone in the evening, faint distant city hum, no voices",
+    12.5
+   ],
+   "title_boom": [
+    "a cinematic whoosh rising into a deep boom impact",
+    1.6
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "build_pop": [
+    "many colourful toy blocks popping into place one after another, quick and satisfying, cartoon",
+    1.6
+   ],
+   "cash": [
+    "a cash register ka-ching with coins, short and bright",
+    0.7
+   ],
+   "glitch": [
+    "a short digital glitch, an electric buzz and crackle flickering like an unstable hologram",
+    1.5
+   ],
+   "paper_land": [
+    "a thick stack of paper sheets dropped flat on a wooden desk, a soft slap and rustle",
+    0.7
+   ],
+   "keyboard_type": [
+    "fast typing on a laptop keyboard, soft clicks, short burst",
+    1.5
+   ],
+   "ui_open": [
+    "a soft digital window opening whoosh with a gentle startup chime, short",
+    0.8
+   ],
+   "heartbeat": [
+    "a slow tense human heartbeat, two thumps, deep and close",
+    1.6
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "dog_bark": [
+    "a small cute dog barking happily twice, short",
+    0.8
+   ],
+   "paper_rip": [
+    "a sheet of paper being torn in half, a sharp ripping sound, close up",
+    0.8
+   ],
+   "sad_music": [
+    "soft melancholic piano with slow strings, emotional and tender, no vocals",
+    8.0
+   ]
+  },
+  "events": [
+   [
+    "H1",
+    "heartbeat",
+    0.25
+   ],
+   [
+    "H2",
+    "counter_tick",
+    0.14,
+    "onset",
+    "R0"
+   ],
+   [
+    "H2+22",
+    "glitch",
+    0.2
+   ],
+   [
+    "R0",
+    "title_boom",
+    0.3,
+    "peak"
+   ],
+   [
+    "R1+2",
+    "build_pop",
+    0.2
+   ],
+   [
+    "R2+2",
+    "cash",
+    0.25
+   ],
+   [
+    "R3+4",
+    "paper_land",
+    0.25
+   ],
+   [
+    "R3+48",
+    "drone_hit",
+    0.2
+   ],
+   [
+    "S1",
+    "room_tone",
+    0.12,
+    "onset",
+    "S6"
+   ],
+   [
+    "S2+6",
+    "dog_bark",
+    0.25
+   ],
+   [
+    "S3+2",
+    "counter_tick",
+    0.14,
+    "onset",
+    "S4"
+   ],
+   [
+    "S4",
+    "glitch",
+    0.25
+   ],
+   [
+    "S4+4",
+    "drone_hit",
+    0.2
+   ],
+   [
+    "S6+10",
+    "keyboard_type",
+    0.2
+   ],
+   [
+    "S6+54",
+    "sparkle",
+    0.2
+   ],
+   [
+    "S7+2",
+    "counter_tick",
+    0.12,
+    "onset",
+    "S8"
+   ],
+   [
+    "S10+2",
+    "paper_land",
+    0.22
+   ],
+   [
+    "S11",
+    "heartbeat",
+    0.28
+   ],
+   [
+    "S12",
+    "paper_rip",
+    0.45
+   ],
+   [
+    "S13",
+    "drone_hit",
+    0.22
+   ],
+   [
+    "S14+2",
+    "ui_open",
+    0.25
+   ],
+   [
+    "S15+2",
+    "counter_tick",
+    0.12,
+    "onset",
+    "S16"
+   ],
+   [
+    "S16+48",
+    "title_boom",
+    0.35,
+    "peak"
+   ],
+   [
+    "S17+4",
+    "drone_hit",
+    0.2
+   ]
+  ],
+  "repeats": [],
+  "music": {
+   "clip": "sad_music",
+   "from": "S9",
+   "until": "S12"
+  },
+  "levels": {
+   "sfx_lu": -3.5,
+   "music_lu": -8.5
+  }
+ }
+}

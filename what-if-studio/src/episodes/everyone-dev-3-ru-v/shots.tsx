@@ -14,7 +14,7 @@ const { Pill, wrap } = V;
 // ---------------------------------------------------------------------------------------------------------------
 // the contract: 760 x 1000, centred on its own origin
 // ---------------------------------------------------------------------------------------------------------------
-const Paper: React.FC<{ id: string; sig: number; date?: number; glow?: number }> = ({ id, sig, date = 0, glow = 0 }) => (
+export const Paper: React.FC<{ id: string; sig: number; date?: number; glow?: number; dateText?: string }> = ({ id, sig, date = 0, glow = 0, dateText = 'ЗАВТРА' }) => (
   <g>
     <rect x={-370} y={-480} width={760} height={1000} rx={14} fill="#000" opacity={0.35} />
     <rect x={-380} y={-500} width={760} height={1000} rx={14} fill="#F4EEDD" />
@@ -36,11 +36,11 @@ const Paper: React.FC<{ id: string; sig: number; date?: number; glow?: number }>
       <path d="M -80 438 Q 60 410 200 436" stroke="#2756C8" strokeWidth={6} fill="none" strokeLinecap="round" />
     </g>
     <text x={-300} y={490} fontFamily={F} fontSize={30} fill="#2A2438">Дата:</text>
-    {date > 0 ? <text x={-190} y={492} fontFamily={FONT.title} fontWeight={900} fontSize={44} fill="#D6283A" opacity={date}>ЗАВТРА</text> : null}
+    {date > 0 ? <text x={-190} y={492} fontFamily={FONT.title} fontWeight={900} fontSize={44} fill="#D6283A" opacity={date}>{dateText}</text> : null}
   </g>
 );
 
-const DeskBg: React.FC<{ t: number; warm?: number }> = ({ t, warm = 1 }) => (
+export const DeskBg: React.FC<{ t: number; warm?: number }> = ({ t, warm = 1 }) => (
   <g>
     <rect x={0} y={0} width={1080} height={1920} fill="#120E18" />
     <circle cx={540} cy={820} r={980} fill="url(#g3warm)" opacity={0.5 * warm + 0.04 * Math.sin(t / 3)} style={{ mixBlendMode: 'screen' }} />
@@ -154,9 +154,9 @@ export const S4: React.FC<ShotProps> = ({ t, len }) => {
 };
 
 // S5: Мы следим за твоими играми
-const SuitFace: React.FC<{ t: number; len: number; sc?: number; look?: number; id?: string }> = ({ t, len, sc = 4.4, look = 0, id }) => {
+export const SuitFace: React.FC<{ t: number; len: number; sc?: number; look?: number; id?: string; expr?: Pose['expr'] }> = ({ t, len, sc = 4.4, look = 0, expr = 'neutral' }) => {
   const s = sc * (1 + 0.06 * clamp(t / len));
-  const pose: Pose = { ...basePose, x: 540, y: 1000 - HEAD.y * s, scale: s, yaw: 0.06, look, expr: 'neutral', armL: { a: 8, b: -4 }, armR: { a: 8, b: -4 } };
+  const pose: Pose = { ...basePose, x: 540, y: 1000 - HEAD.y * s, scale: s, yaw: 0.06, look, expr, armL: { a: 8, b: -4 }, armR: { a: 8, b: -4 } };
   return (
     <g>
       <rect x={0} y={0} width={1080} height={1920} fill="#0A060E" />
