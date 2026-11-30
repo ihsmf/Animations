@@ -235,8 +235,8 @@ export const S7: React.FC<ShotProps> = ({ t }) => (
     <rect x={0} y={0} width={1080} height={1920} fill="#08101C" />
     <circle cx={540} cy={760} r={780} fill="url(#g3cool)" opacity={0.3} style={{ mixBlendMode: 'screen' }} />
     {Array.from({ length: 12 }).map((_, i) => <rect key={i} x={0} y={i * 160 + ((t * 6) % 160)} width={1080} height={2} fill="#7FD4FF" opacity={0.08} />)}
-    <Dog x={540} y={760} s={2.5} wire rot={t / 10} />
-    <Callout t={t - 36} lines={['ЗА', 'СЕКУНДЫ']} size={138} cy={1220} color="#FFFFFF" glow="#3AA8FF" shake={10} />
+    <Dog x={540} y={600} s={2.3} wire rot={t / 10} />
+    <Callout t={t - 36} lines={['ЗА', 'СЕКУНДЫ']} size={132} cy={1010} color="#FFFFFF" glow="#3AA8FF" shake={10} />
   </g>
 );
 export const S8: React.FC<ShotProps> = ({ t }) => (
