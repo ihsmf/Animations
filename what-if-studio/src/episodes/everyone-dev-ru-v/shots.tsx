@@ -13,14 +13,14 @@ import { Viewport, Block, Mini, UI, RAINBOW, OBBY, topOf, hop } from '../everyon
 const PIP = LOOKS.pipHood;
 const SUIT = LOOKS.suit;
 const F = FONT.ui;
-const camV = (cx: number, cy: number, z: number) => `translate(540 960) scale(${z}) translate(${-cx} ${-cy})`;
+export const camV = (cx: number, cy: number, z: number) => `translate(540 960) scale(${z}) translate(${-cx} ${-cy})`;
 
 /** A tall window onto the 1920 x 1080 world: full height, 608 world units wide, centred on (fx, fy). */
-const Crop: React.FC<{ fx: number; fy?: number; z?: number; children: React.ReactNode }> = ({ fx, fy = 540, z = 1, children }) => (
+export const Crop: React.FC<{ fx: number; fy?: number; z?: number; children: React.ReactNode }> = ({ fx, fy = 540, z = 1, children }) => (
   <g transform={camV(fx, fy, (1920 / 1080) * z)}>{children}</g>
 );
 
-const Pill: React.FC<{ text: string; dot?: string; t: number; y?: number; w?: number }> = ({ text, dot = UI.orange, t, y = 150, w = 760 }) => (
+export const Pill: React.FC<{ text: string; dot?: string; t: number; y?: number; w?: number }> = ({ text, dot = UI.orange, t, y = 150, w = 760 }) => (
   <g transform={`translate(${540 - w / 2} ${y})`}>
     <rect x={0} y={0} width={w} height={88} rx={44} fill="#0B0A10" opacity={0.62} />
     <circle cx={46} cy={44} r={12} fill={dot} opacity={0.6 + 0.4 * Math.sin(t / 3)} />
@@ -28,7 +28,7 @@ const Pill: React.FC<{ text: string; dot?: string; t: number; y?: number; w?: nu
   </g>
 );
 
-const wrap = (Base: React.FC<ShotProps>, fx: number, extra?: (p: ShotProps) => React.ReactNode, fy = 540, z = 1): React.FC<ShotProps> => (p) => (
+export const wrap = (Base: React.FC<ShotProps>, fx: number, extra?: (p: ShotProps) => React.ReactNode, fy = 540, z = 1): React.FC<ShotProps> => (p) => (
   <g>
     <Crop fx={fx} fy={fy} z={z}>
       <Base {...p} />
@@ -40,8 +40,8 @@ const wrap = (Base: React.FC<ShotProps>, fx: number, extra?: (p: ShotProps) => R
 // ---------------------------------------------------------------------------------------------------------------
 // Studio, tall: title bar and ribbon, the viewport (1080 x 760), the Assistant under it
 // ---------------------------------------------------------------------------------------------------------------
-const StudioV: React.FC<{ t: number; id: string; built?: number; typed?: string; sent?: boolean; reply?: number; avatar?: React.ReactNode }> = ({
-  t, id, built = 0, typed = '', sent = false, reply = 0, avatar,
+export const StudioV: React.FC<{ t: number; id: string; built?: number; typed?: string; sent?: boolean; reply?: number; avatar?: React.ReactNode; prompt?: string; lines?: [string, string, string] }> = ({
+  t, id, built = 0, typed = '', sent = false, reply = 0, avatar, prompt = 'сделай мне обби', lines = ['Готово! 100 уровней.', 'Добавил лаву.', 'Не за что.'],
 }) => (
   <g>
     <rect x={0} y={0} width={1080} height={1920} fill={UI.bg} />
@@ -61,15 +61,15 @@ const StudioV: React.FC<{ t: number; id: string; built?: number; typed?: string;
     {sent ? (
       <g>
         <rect x={140} y={1070} width={900} height={104} rx={30} fill={UI.blue} />
-        <text x={176} y={1138} fontFamily={F} fontSize={44} fill="#fff">сделай мне обби</text>
+        <text x={176} y={1138} fontFamily={F} fontSize={44} fill="#fff">{prompt}</text>
       </g>
     ) : null}
     {reply > 0 ? (
       <g opacity={clamp(reply * 3)}>
         <rect x={40} y={1210} width={900} height={340} rx={30} fill={UI.panel2} />
-        <text x={76} y={1288} fontFamily={F} fontSize={44} fill={UI.text}>Готово! 100 уровней.</text>
-        <text x={76} y={1356} fontFamily={F} fontSize={44} fill={UI.text}>Добавил лаву.</text>
-        <text x={76} y={1424} fontFamily={F} fontSize={44} fill={UI.orange}>Не за что.</text>
+        <text x={76} y={1288} fontFamily={F} fontSize={44} fill={UI.text}>{lines[0]}</text>
+        <text x={76} y={1356} fontFamily={F} fontSize={44} fill={UI.text}>{lines[1]}</text>
+        <text x={76} y={1424} fontFamily={F} fontSize={44} fill={UI.orange}>{lines[2]}</text>
         <path d="M 80 1480 L 106 1504 L 150 1458" stroke={UI.green} strokeWidth={9} fill="none" strokeLinecap="round" strokeLinejoin="round" />
       </g>
     ) : null}
@@ -84,7 +84,7 @@ const StudioV: React.FC<{ t: number; id: string; built?: number; typed?: string;
   </g>
 );
 
-const Dark: React.FC<{ children: React.ReactNode }> = ({ children }) => (
+export const Dark: React.FC<{ children: React.ReactNode }> = ({ children }) => (
   <g>
     <rect x={0} y={0} width={1080} height={1920} fill="#060509" />
     {children}

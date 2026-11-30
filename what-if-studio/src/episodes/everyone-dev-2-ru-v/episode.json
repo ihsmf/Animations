@@ -1,0 +1,518 @@
+{
+ "id": "EveryoneDev2RuV",
+ "slug": "everyone-dev-2-ru-v",
+ "topic": "Что, если все станут разработчиками Roblox с помощью ИИ? (Часть 2 из 5: Золотая лихорадка)",
+ "title": [
+  "ЧАСТЬ 2 ИЗ 5",
+  "ЗОЛОТАЯ ЛИХОРАДКА"
+ ],
+ "accent": "ЗОЛОТАЯ",
+ "power": {
+  "word": "one sentence",
+  "rule": "type one sentence into Roblox Studio and a finished game appears in seconds",
+  "look": "a glowing prompt box and a build-in of blocks; every screen on Earth lit"
+ },
+ "script": [
+  {
+   "beat": "1 cold open: the front page",
+   "text": "Вторник. Ты открываешь главную страницу. За ночь появилось двадцать тысяч новых игр. И все одинаковые."
+  },
+  {
+   "beat": "1 cold open: the clones",
+   "text": "Укради печеньку. Вырасти печеньку. Укради вырощенную печеньку. К обеду таких игр уже сто тысяч."
+  },
+  {
+   "beat": "3 the fun part: faster",
+   "text": "Чтобы выделиться, нужно быстрее. Ты просишь ИИ: сделай десять игр. Готово. Сто игр. Готово. Тысячу игр. Готово."
+  },
+  {
+   "beat": "4 the turn: real money, one real fact",
+   "text": "Первые деньги пришли в среду. Тридцать тысяч робуксов, это сто четырнадцать долларов. Это правда. Зачем учиться, если можно строить?"
+  },
+  {
+   "beat": "5-7 reactions and the cliffhanger",
+   "text": "Мо смеётся. Сестра в восторге. Мама стучит в дверь, но ты не слышишь. Зато проверяешь профиль Костюма. Игр: ноль. Подписчиков: один. А в строке «Создатель» написано твоё имя."
+  }
+ ],
+ "science": [
+  {
+   "claim": "Тридцать тысяч робуксов, заработанных в играх, это сто четырнадцать долларов.",
+   "working": "Стандартный курс программы Developer Exchange: 0,0038 доллара за один заработанный Robux. 30 000 x 0,0038 = 114 долларов. Roblox называет ту же цифру в документации: 114 USD за 30 000 Earned Robux.",
+   "source": "Roblox Creator Docs, Developer Exchange (create.roblox.com/docs/production/monetization/developer-exchange); курс действует с 5 сентября 2025"
+  }
+ ],
+ "cast": [
+  "pipHood",
+  "mo",
+  "sis",
+  "mom",
+  "suit"
+ ],
+ "easter_eggs": [
+  "Лента копирует хит: «Укради печеньку», «Вырасти печеньку», «Укради вырощенную печеньку»",
+  "Курс вывода 0,0038 доллара за Robux на наклейке из части 1 теперь в расчёте",
+  "В карточке Костюма: «Создатель: ты»"
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "wide",
+   "set": "study",
+   "key": 14,
+   "note": "Вторник: Pip за столом, ноутбук светится"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "set": "screen",
+   "key": 50,
+   "note": "главная страница Roblox: лента игр"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "screen",
+   "key": 40,
+   "note": "за ночь +20 000 игр: лента несётся вверх"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "screen",
+   "key": 20,
+   "note": "стена одинаковых плиток-клонов"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "set": "screen",
+   "key": 24,
+   "note": "игра: Укради печеньку"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "set": "screen",
+   "key": 30,
+   "note": "игра: Вырасти печеньку"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "set": "screen",
+   "key": 30,
+   "note": "игра: Укради вырощенную печеньку"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "set": "screen",
+   "key": 60,
+   "note": "счётчик: 100 000 таких игр к обеду"
+  },
+  {
+   "id": "S9",
+   "size": "close-up",
+   "set": "study",
+   "key": 40,
+   "note": "Pip в панике смотрит на ленту"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "set": "screen",
+   "key": 90,
+   "note": "Studio: «сделай десять игр», ответ Готово"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "set": "screen",
+   "key": 40,
+   "note": "стена из 100 игр"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "set": "screen",
+   "key": 40,
+   "note": "стена из 1000 игр"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "set": "screen",
+   "key": 45,
+   "note": "экран вывода денег: баланс растёт"
+  },
+  {
+   "id": "S14",
+   "size": "schematic",
+   "set": "schematic",
+   "key": 100,
+   "note": "30 000 робуксов x 0,0038 = 114 долларов"
+  },
+  {
+   "id": "S15",
+   "size": "medium",
+   "set": "study",
+   "key": 30,
+   "note": "Pip, довольный: зачем учиться"
+  },
+  {
+   "id": "S16",
+   "size": "medium",
+   "set": "bedroom",
+   "key": 22,
+   "note": "Мо смеётся"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "set": "kitchen",
+   "key": 20,
+   "note": "сестра в восторге"
+  },
+  {
+   "id": "S18",
+   "size": "medium",
+   "set": "kitchen",
+   "key": 30,
+   "note": "мама стучит в дверь, ты не слышишь"
+  },
+  {
+   "id": "S19",
+   "size": "medium",
+   "set": "study",
+   "key": 20,
+   "note": "Pip проверяет профиль Костюма"
+  },
+  {
+   "id": "S20",
+   "size": "insert",
+   "set": "screen",
+   "key": 150,
+   "note": "карточка Костюма: Игр 0, Подписчиков 1, Создатель: ты"
+  },
+  {
+   "id": "S21",
+   "size": "end card",
+   "set": "screen",
+   "key": 40,
+   "note": "СОЗДАТЕЛЬ: ТЫ? Часть 2 из 5"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "Вторник"
+  },
+  {
+   "shot": "S2",
+   "at": "открываешь"
+  },
+  {
+   "shot": "S3",
+   "at": "появилось"
+  },
+  {
+   "shot": "S4",
+   "at": "одинаковые"
+  },
+  {
+   "shot": "S5",
+   "at": "Укради"
+  },
+  {
+   "shot": "S6",
+   "at": "Вырасти"
+  },
+  {
+   "shot": "S7",
+   "at": "вырощенную"
+  },
+  {
+   "shot": "S8",
+   "at": "обеду"
+  },
+  {
+   "shot": "S9",
+   "at": "выделиться"
+  },
+  {
+   "shot": "S10",
+   "at": "просишь"
+  },
+  {
+   "shot": "S11",
+   "at": "Сто"
+  },
+  {
+   "shot": "S12",
+   "at": "Тысячу"
+  },
+  {
+   "shot": "S13",
+   "at": "Первые"
+  },
+  {
+   "shot": "S14",
+   "at": "Тридцать"
+  },
+  {
+   "shot": "S15",
+   "at": "Зачем"
+  },
+  {
+   "shot": "S16",
+   "at": "Мо"
+  },
+  {
+   "shot": "S17",
+   "at": "Сестра"
+  },
+  {
+   "shot": "S18",
+   "at": "Мама"
+  },
+  {
+   "shot": "S19",
+   "at": "Зато"
+  },
+  {
+   "shot": "S20",
+   "at": "Костюма"
+  },
+  {
+   "shot": "S21",
+   "at": "имя+12"
+  }
+ ],
+ "tail": 1.8,
+ "fx": [
+  {
+   "at": "S21",
+   "kind": "flash",
+   "color": "#FF3344",
+   "o": 0.3
+  },
+  {
+   "at": "S20+116",
+   "kind": "flash",
+   "color": "#FF3344",
+   "o": 0.25
+  }
+ ],
+ "sound": {
+  "clips": {
+   "room_tone": [
+    "quiet indoor room tone in the evening, faint distant city hum, no voices",
+    12.5
+   ],
+   "title_boom": [
+    "a cinematic whoosh rising into a deep boom impact",
+    1.6
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "keyboard_type": [
+    "fast typing on a laptop keyboard, soft clicks, short burst",
+    1.5
+   ],
+   "ui_open": [
+    "a soft digital window opening whoosh with a gentle startup chime, short",
+    0.8
+   ],
+   "build_pop": [
+    "many colourful toy blocks popping into place one after another, quick and satisfying, cartoon",
+    1.6
+   ],
+   "cash": [
+    "a cash register ka-ching with coins, short and bright",
+    0.7
+   ],
+   "screens_on": [
+    "a rising soft electronic shimmer as thousands of screens power on, digital hum building",
+    3.0
+   ],
+   "knock": [
+    "three firm knocks on a wooden door, muffled, from inside a room",
+    1.0
+   ],
+   "music": [
+    "upbeat quirky background music with pizzicato strings and light synth plucks, curious and playful, 120 bpm, no vocals",
+    26.0
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "room_tone",
+    0.12,
+    "onset",
+    "S9"
+   ],
+   [
+    "S2+4",
+    "ui_open",
+    0.2
+   ],
+   [
+    "S3+4",
+    "screens_on",
+    0.1,
+    "onset",
+    "S4"
+   ],
+   [
+    "S4+2",
+    "counter_tick",
+    0.12,
+    "onset",
+    "S5"
+   ],
+   [
+    "S5+30",
+    "pop",
+    0.2
+   ],
+   [
+    "S6+36",
+    "pop",
+    0.2
+   ],
+   [
+    "S7+40",
+    "pop",
+    0.2
+   ],
+   [
+    "S8+4",
+    "counter_tick",
+    0.12,
+    "onset",
+    "S9"
+   ],
+   [
+    "S10+36",
+    "keyboard_type",
+    0.16
+   ],
+   [
+    "S10+74",
+    "pop",
+    0.25
+   ],
+   [
+    "S11+2",
+    "build_pop",
+    0.2
+   ],
+   [
+    "S12+2",
+    "build_pop",
+    0.25
+   ],
+   [
+    "S12+4",
+    "counter_tick",
+    0.12,
+    "onset",
+    "S13"
+   ],
+   [
+    "S13+50",
+    "cash",
+    0.25
+   ],
+   [
+    "S14+8",
+    "counter_tick",
+    0.14,
+    "onset",
+    "S15"
+   ],
+   [
+    "S17+20",
+    "sparkle",
+    0.15
+   ],
+   [
+    "S18+20",
+    "knock",
+    0.2
+   ],
+   [
+    "S20-8",
+    "drone_hit",
+    0.2
+   ],
+   [
+    "S20+6",
+    "pop",
+    0.08
+   ],
+   [
+    "S20+26",
+    "pop",
+    0.08
+   ],
+   [
+    "S20+58",
+    "pop",
+    0.08
+   ],
+   [
+    "S20+116",
+    "drone_hit",
+    0.25
+   ],
+   [
+    "S21+6",
+    "title_boom",
+    0.35,
+    "peak"
+   ]
+  ],
+  "repeats": [],
+  "music": {
+   "clip": "music",
+   "until": "S13"
+  },
+  "levels": {
+   "sfx_lu": -3.5,
+   "music_lu": -9.5
+  }
+ },
+ "voice": {
+  "id": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ },
+ "gaps": {
+  "word": 0.1,
+  "comma": 0.15,
+  "sentence": 0.2,
+  "question": 0.32
+ },
+ "format": "vertical 1080x1920 (9:16)"
+}
