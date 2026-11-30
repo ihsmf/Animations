@@ -239,9 +239,9 @@ export const S8: React.FC<ShotProps> = ({ t }) => {
 // ---------------------------------------------------------------------------------------------------------------
 // S10: the pet egg, tall
 // ---------------------------------------------------------------------------------------------------------------
-export const S10: React.FC<ShotProps> = ({ t }) => {
-  const wob = t < 33 ? Math.sin(t * 1.6) * Math.min(6 + t * 0.5, 18) : 0;
-  const hatch = clamp((t - 33) / 4);
+export const petShot = (H: number): React.FC<ShotProps> => ({ t }) => {
+  const wob = t < H ? Math.sin(t * 1.6) * Math.min(6 + t * 0.5, 18) : 0;
+  const hatch = clamp((t - H) / 4);
   const rainbow = RAINBOW[Math.floor(t / 2) % 6];
   return (
     <g>
@@ -255,7 +255,7 @@ export const S10: React.FC<ShotProps> = ({ t }) => {
           <ellipse cx={0} cy={110} rx={150} ry={30} fill="#000" opacity={0.15} />
           <path d="M 0 -200 Q 150 -190 150 0 Q 150 120 0 120 Q -150 120 -150 0 Q -150 -190 0 -200 Z" fill="#FFF3D6" stroke="#C9A24C" strokeWidth={8} />
           {[[-60, -80], [50, -20], [-20, 40], [70, -110]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={20 + i * 3} fill="#6AC3B5" opacity={0.85} />)}
-          {t > 20 ? <path d="M -70 -20 L -30 -50 L 0 -10 L 40 -48 L 80 -10" stroke="#5A3A18" strokeWidth={7} fill="none" strokeLinejoin="round" /> : null}
+          {t > H * 0.6 ? <path d="M -70 -20 L -30 -50 L 0 -10 L 40 -48 L 80 -10" stroke="#5A3A18" strokeWidth={7} fill="none" strokeLinejoin="round" /> : null}
         </g>
       ) : (
         <g transform={`translate(540 1060) scale(${1.7 * backOut(hatch)})`}>
@@ -272,14 +272,14 @@ export const S10: React.FC<ShotProps> = ({ t }) => {
         </g>
       )}
       {hatch >= 0.5 ? (
-        <g transform={`translate(540 380) scale(${backOut(clamp((t - 37) / 5))})`}>
+        <g transform={`translate(540 380) scale(${backOut(clamp((t - H - 4) / 5))})`}>
           <rect x={-480} y={-110} width={960} height={250} rx={44} fill="#0B0A10" opacity={0.85} />
           <text y={30} textAnchor="middle" fontFamily={FONT.title} fontWeight={900} fontSize={100} fill={rainbow}>ЛЕГЕНДАРНЫЙ!</text>
           <text y={100} textAnchor="middle" fontFamily={F} fontSize={40} fill="#fff" letterSpacing={2}>ШАНС ВЫПАДЕНИЯ 0,0001%</text>
         </g>
       ) : null}
       {hatch >= 0.5 ? Array.from({ length: 28 }).map((_, i) => {
-        const p = clamp((t - 35) / 22);
+        const p = clamp((t - H - 2) / 22);
         const x = 540 + (rnd(i, 4) - 0.5) * 1100 * p;
         const y = 600 + p * p * 800 - (1 - p) * 260 * rnd(i, 5);
         return <rect key={i} x={x} y={y} width={20} height={12} fill={RAINBOW[i % 6]} transform={`rotate(${rnd(i, 6) * 360 + p * 400} ${x} ${y})`} />;
@@ -289,11 +289,13 @@ export const S10: React.FC<ShotProps> = ({ t }) => {
   );
 };
 
+export const S10 = petShot(33);
+
 // ---------------------------------------------------------------------------------------------------------------
 // S12: Grandma's cookie tycoon, tall
 // ---------------------------------------------------------------------------------------------------------------
-export const S12: React.FC<ShotProps> = ({ t }) => {
-  const press = clamp((t - 44) / 3);
+export const recipeShot = (P: number): React.FC<ShotProps> => ({ t }) => {
+  const press = clamp((t - P) / 3);
   return (
     <g>
       <rect x={0} y={0} width={1080} height={1920} fill="#F2E3C6" />
@@ -317,6 +319,8 @@ export const S12: React.FC<ShotProps> = ({ t }) => {
     </g>
   );
 };
+
+export const S12 = recipeShot(44);
 
 // ---------------------------------------------------------------------------------------------------------------
 // S14: the front page, two columns

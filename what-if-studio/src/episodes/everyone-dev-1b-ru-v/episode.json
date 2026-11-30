@@ -1,0 +1,641 @@
+{
+ "id": "EveryoneDev1bRuV",
+ "slug": "everyone-dev-1b-ru-v",
+ "topic": "Что, если все станут разработчиками Roblox с помощью ИИ? (Часть 1 из 5: Запрос)",
+ "title": [
+  "ЧТО, ЕСЛИ ВСЕ СТАНУТ",
+  "РАЗРАБОТЧИКАМИ ROBLOX С ИИ?"
+ ],
+ "accent": "ROBLOX",
+ "power": {
+  "word": "one sentence",
+  "rule": "type one sentence into Roblox Studio and a finished game appears in seconds",
+  "look": "a glowing prompt box and a build-in of blocks; every screen on Earth lit"
+ },
+ "script": [
+  {
+   "beat": "0 hook: flash-forward",
+   "text": "[whispers] Через пять дней в Роблоксе не останется ни одного игрока."
+  },
+  {
+   "beat": "0 hook: the promise",
+   "text": "[serious] А началось всё с одного предложения."
+  },
+  {
+   "beat": "1 cold open: Pip",
+   "text": "[excited] Понедельник. Ты открываешь Роблокс Студио и пишешь: сделай мне обби. Десять секунд, и всё готово. Прыжок. Победа!"
+  },
+  {
+   "beat": "1 cold open: Mo, sister, mum",
+   "text": "[excited] Мо пишет: тайкун. Готово. Сестра: игра про питомцев. Готово. Мама: рецепты. Готово."
+  },
+  {
+   "beat": "1 cold open: everyone",
+   "text": "К пятнице игру сделал каждый на Земле. [dramatic] Десять миллионов обби."
+  },
+  {
+   "beat": "2 the premise (title card)",
+   "text": "Что, если все станут разработчиками Роблокс с помощью ИИ?"
+  },
+  {
+   "beat": "4 the turn: the cost, one real fact",
+   "text": "[serious] Но посчитай. Восемь миллиардов игр, по одной в минуту. Это больше пятнадцати тысяч лет. Это правда."
+  },
+  {
+   "beat": "5-7 the cliffhanger",
+   "text": "А кто будет играть? [whispers] Никто. Все заняты стройкой. Кроме одного аккаунта. Первый уровень. Ни одной игры. Только наблюдает. Ник: [dramatic] Костюм."
+  }
+ ],
+ "science": [
+  {
+   "claim": "Восемь миллиардов игр, по одной в минуту, это больше пятнадцати тысяч лет.",
+   "working": "8,000,000,000 games x 1 minute = 8.0e9 minutes. A year is 365 x 24 x 60 = 525,600 minutes. 8.0e9 / 525,600 = 15,220 years (15,246 with leap days). Nonstop play, no sleep. 'Over fifteen thousand' holds either way.",
+   "source": "arithmetic; world population about 8.1 billion (UN World Population Prospects 2024)"
+  }
+ ],
+ "cast": [
+  "pipHood",
+  "mo",
+  "sis",
+  "mom",
+  "suit"
+ ],
+ "easter_eggs": [
+  "Studio title bar reads 'Place1'; baseplate with studs and a spawn pad",
+  "Assistant reply: 'Done! 100 stages. Added lava. You're welcome.'",
+  "The jump ends in an 'oof' (text + sound) before the win",
+  "Mo's tycoon has a REBIRTH button; the sister's egg is 'Legendary 0.0001%'",
+  "Front page tiles: 'Escape the Obby (FREE VIP)', 'Steal a Cookie', 'Grow a Cookie', 'Not Another Obby', one tile at '25.4M playing' (the real single-game record, Oct 2025)",
+  "Mo's bedroom clock stops on 4:04",
+  "Pip's laptop sticker reads 0.0038 (the DevEx rate in dollars per Robux)",
+  "The account card for Suit: Joined Day 1, Friends 0, Badges 1: 'Welcome'"
+ ],
+ "shots": [
+  {
+   "id": "H1",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 80,
+   "note": "хук: счётчик игроков падает до нуля, город гаснет"
+  },
+  {
+   "id": "H2",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 30,
+   "note": "хук: вспышка Костюма"
+  },
+  {
+   "id": "S1",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 14,
+   "note": "Понедельник: Pip за столом"
+  },
+  {
+   "id": "S2",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 40,
+   "note": "Studio открывается"
+  },
+  {
+   "id": "S3",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 58,
+   "note": "ты пишешь: СДЕЛАЙ МНЕ ОБИ (акцент по центру)"
+  },
+  {
+   "id": "S4",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 40,
+   "note": "десять секунд: обби собирается, обратный отсчёт"
+  },
+  {
+   "id": "S5",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 18,
+   "note": "прыжок, oof"
+  },
+  {
+   "id": "S6",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 14,
+   "note": "победа"
+  },
+  {
+   "id": "S7",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 22,
+   "note": "Мо"
+  },
+  {
+   "id": "S8",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 30,
+   "note": "тайкун Мо"
+  },
+  {
+   "id": "S9",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 24,
+   "note": "сестра"
+  },
+  {
+   "id": "S10",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 30,
+   "note": "питомец"
+  },
+  {
+   "id": "S11",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 16,
+   "note": "мама"
+  },
+  {
+   "id": "S12",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 30,
+   "note": "рецепты"
+  },
+  {
+   "id": "S13",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 60,
+   "note": "к пятнице: город светится экранами"
+  },
+  {
+   "id": "S14",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 34,
+   "note": "10 000 000 обби (акцент)"
+  },
+  {
+   "id": "S15",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 70,
+   "note": "титул: Что, если все станут разработчиками"
+  },
+  {
+   "id": "S16",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 80,
+   "note": "математика: 8 000 000 000 игр"
+  },
+  {
+   "id": "S17",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 70,
+   "note": "15 220 лет"
+  },
+  {
+   "id": "S18",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 40,
+   "note": "класс: никто не играет"
+  },
+  {
+   "id": "S19",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 140,
+   "note": "карточка Костюма"
+  },
+  {
+   "id": "S20",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 60,
+   "note": "НИК: КОСТЮМ, часть 1 из 5"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "H1",
+   "at": "Через"
+  },
+  {
+   "shot": "H2",
+   "at": "началось"
+  },
+  {
+   "shot": "S1",
+   "at": "Понедельник"
+  },
+  {
+   "shot": "S2",
+   "at": "открываешь"
+  },
+  {
+   "shot": "S3",
+   "at": "пишешь"
+  },
+  {
+   "shot": "S4",
+   "at": "Десять"
+  },
+  {
+   "shot": "S5",
+   "at": "Прыжок"
+  },
+  {
+   "shot": "S6",
+   "at": "Победа"
+  },
+  {
+   "shot": "S7",
+   "at": "Мо"
+  },
+  {
+   "shot": "S8",
+   "at": "тайкун"
+  },
+  {
+   "shot": "S9",
+   "at": "Сестра"
+  },
+  {
+   "shot": "S10",
+   "at": "питомцев"
+  },
+  {
+   "shot": "S11",
+   "at": "Мама"
+  },
+  {
+   "shot": "S12",
+   "at": "рецепты"
+  },
+  {
+   "shot": "S13",
+   "at": "пятнице"
+  },
+  {
+   "shot": "S14",
+   "at": "Десять"
+  },
+  {
+   "shot": "S15",
+   "at": "Что"
+  },
+  {
+   "shot": "S16",
+   "at": "посчитай"
+  },
+  {
+   "shot": "S17",
+   "at": "больше"
+  },
+  {
+   "shot": "S18",
+   "at": "кто"
+  },
+  {
+   "shot": "S19",
+   "at": "Кроме"
+  },
+  {
+   "shot": "S20",
+   "at": "Ник"
+  }
+ ],
+ "tail": 1.5,
+ "fx": [
+  {
+   "at": "H1+82",
+   "kind": "flash",
+   "color": "#FF3344",
+   "o": 0.4
+  },
+  {
+   "at": "H1+82",
+   "kind": "shake",
+   "len": 10,
+   "amp": 12
+  },
+  {
+   "at": "H2",
+   "kind": "flash",
+   "color": "#FFFFFF",
+   "o": 0.5
+  },
+  {
+   "at": "S3+58",
+   "kind": "flash",
+   "color": "#7FD4FF",
+   "o": 0.4
+  },
+  {
+   "at": "S4+44",
+   "kind": "flash",
+   "color": "#DDF2FF",
+   "o": 0.4
+  },
+  {
+   "at": "S6",
+   "kind": "flash",
+   "color": "#FFF3DC",
+   "o": 0.4
+  },
+  {
+   "at": "S15",
+   "kind": "flash",
+   "color": "#FFF3DC"
+  },
+  {
+   "at": "S20",
+   "kind": "flash",
+   "color": "#FF3344",
+   "o": 0.3
+  }
+ ],
+ "voice": {
+  "id": "IKne3meq5aSn9XLyUdCD",
+  "model": "eleven_v3",
+  "settings": {
+   "stability": 0.25,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "use_speaker_boost": true
+  }
+ },
+ "gaps": {
+  "word": 0.1,
+  "comma": 0.15,
+  "sentence": 0.22,
+  "question": 0.35
+ },
+ "format": "vertical 1080x1920 (9:16), v2: hook, subtitles, callouts, v3 voice",
+ "sound": {
+  "clips": {
+   "room_tone": [
+    "quiet indoor room tone in the evening, faint distant city hum, no voices",
+    12.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "title_boom": [
+    "a cinematic whoosh rising into a deep boom impact",
+    1.6
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "power_down": [
+    "a whole city losing power, a deep electrical power-down whine dropping in pitch into silence",
+    2.5
+   ],
+   "glitch": [
+    "a short digital glitch, an electric buzz and crackle flickering like an unstable hologram",
+    1.5
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "keyboard_type": [
+    "fast typing on a laptop keyboard, soft clicks, short burst",
+    1.5
+   ],
+   "ui_open": [
+    "a soft digital window opening whoosh with a gentle startup chime, short",
+    0.8
+   ],
+   "build_pop": [
+    "many colourful toy blocks popping into place one after another, quick and satisfying, cartoon",
+    1.6
+   ],
+   "jump_boing": [
+    "a cartoon jump boing, short and springy",
+    0.5
+   ],
+   "oof": [
+    "a short low-pitched video game character grunt 'oof' as it falls, blocky, cartoon, short",
+    0.5
+   ],
+   "win_jingle": [
+    "a bright short arcade victory jingle, cheerful",
+    0.9
+   ],
+   "cash": [
+    "a cash register ka-ching with coins, short and bright",
+    0.7
+   ],
+   "egg_hatch": [
+    "an egg cracking open with a magical sparkle and a cute squeak, cartoon",
+    1.0
+   ],
+   "screens_on": [
+    "a rising soft electronic shimmer as thousands of screens power on, digital hum building",
+    3.0
+   ],
+   "music": [
+    "upbeat quirky background music with pizzicato strings and light synth plucks, curious and playful, 120 bpm, no vocals",
+    26.0
+   ]
+  },
+  "events": [
+   [
+    "H1",
+    "power_down",
+    0.3,
+    "onset",
+    "H2"
+   ],
+   [
+    "H1+82",
+    "drone_hit",
+    0.25
+   ],
+   [
+    "H2",
+    "glitch",
+    0.25
+   ],
+   [
+    "S1",
+    "room_tone",
+    0.12,
+    "onset",
+    "S7"
+   ],
+   [
+    "S2+4",
+    "ui_open",
+    0.2
+   ],
+   [
+    "S3+19",
+    "keyboard_type",
+    0.25
+   ],
+   [
+    "S3+58",
+    "pop",
+    0.3
+   ],
+   [
+    "S4+4",
+    "build_pop",
+    0.22
+   ],
+   [
+    "S4+50",
+    "sparkle",
+    0.2
+   ],
+   [
+    "S5",
+    "jump_boing",
+    0.12
+   ],
+   [
+    "S5+13",
+    "oof",
+    0.3
+   ],
+   [
+    "S6+8",
+    "win_jingle",
+    0.18,
+    "onset",
+    "S7+4"
+   ],
+   [
+    "S8+42",
+    "cash",
+    0.25
+   ],
+   [
+    "S10+19",
+    "egg_hatch",
+    0.4
+   ],
+   [
+    "S12+40",
+    "pop",
+    0.3
+   ],
+   [
+    "S13+4",
+    "screens_on",
+    0.1,
+    "onset",
+    "S14"
+   ],
+   [
+    "S14",
+    "counter_tick",
+    0.12,
+    "onset",
+    "S15"
+   ],
+   [
+    "S14+34",
+    "pop",
+    0.25
+   ],
+   [
+    "S15",
+    "title_boom",
+    0.35,
+    "peak"
+   ],
+   [
+    "S15+30",
+    "roof_wind",
+    0.07,
+    "onset",
+    "S16"
+   ],
+   [
+    "S16+10",
+    "counter_tick",
+    0.14,
+    "onset",
+    "S17"
+   ],
+   [
+    "S17+10",
+    "counter_tick",
+    0.14,
+    "onset",
+    "S18"
+   ],
+   [
+    "S18",
+    "keyboard_type",
+    0.12
+   ],
+   [
+    "S18+50",
+    "keyboard_type",
+    0.12
+   ],
+   [
+    "S19-8",
+    "drone_hit",
+    0.2
+   ],
+   [
+    "S19+8",
+    "pop",
+    0.08
+   ],
+   [
+    "S19+44",
+    "pop",
+    0.08
+   ],
+   [
+    "S19+88",
+    "pop",
+    0.08
+   ],
+   [
+    "S20+46",
+    "title_boom",
+    0.35,
+    "peak"
+   ]
+  ],
+  "repeats": [],
+  "music": {
+   "clip": "music",
+   "from": "S1",
+   "until": "S15"
+  },
+  "levels": {
+   "sfx_lu": -3.5,
+   "music_lu": -9.5
+  }
+ }
+}
