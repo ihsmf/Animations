@@ -466,6 +466,11 @@
   }
  ],
  "audio": {
-  "voice": "everyone-dev-2b-ru-v/voice.wav"
+  "voice": "everyone-dev-2b-ru-v/voice.wav",
+  "sfx": "everyone-dev-2b-ru-v/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.6888,
+  "music": "everyone-dev-2b-ru-v/music.wav",
+  "musicVol": 0.3785
  }
 }

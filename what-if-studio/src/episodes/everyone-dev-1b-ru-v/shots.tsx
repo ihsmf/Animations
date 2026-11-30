@@ -188,7 +188,7 @@ export const S15: React.FC<ShotProps> = ({ t, len }) => {
 // ---------------------------------------------------------------------------------------------------------------
 // S19: карточка Костюма (строки по словам диктора), S20: финал
 // ---------------------------------------------------------------------------------------------------------------
-export const S19: React.FC<ShotProps> = ({ t, len }) => {
+const S19card: React.FC<ShotProps> = ({ t, len }) => {
   const row = (at: number) => clamp((t - at) / 6);
   const T = (x: number, y: number, s: number, c: string, txt: string, a: 'start' | 'middle' = 'middle') => (
     <text x={x} y={y} fontFamily={F} fontSize={s} fill={c} textAnchor={a}>{txt}</text>
@@ -231,6 +231,16 @@ export const S19: React.FC<ShotProps> = ({ t, len }) => {
     </Crop>
   );
 };
+
+// the card, a little smaller and lifted, so the subtitles don't sit on its text
+export const S19: React.FC<ShotProps> = (p) => (
+  <g>
+    <rect x={0} y={0} width={1080} height={1920} fill="#050409" />
+    <g transform="translate(540 100) scale(0.78) translate(-540 0)">
+      <S19card {...p} />
+    </g>
+  </g>
+);
 
 export const S20: React.FC<ShotProps> = ({ t }) => {
   const a = backOut(clamp(t / 8));

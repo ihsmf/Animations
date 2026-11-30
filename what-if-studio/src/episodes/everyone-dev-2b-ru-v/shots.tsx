@@ -7,6 +7,8 @@ import * as B from '../everyone-dev-ru/shots';
 // Часть 2, версия 2 (вертикально): хук-флэшфорвард, акценты по центру, субтитры.
 const F = FONT.ui;
 const SUIT = LOOKS.suit;
+// the account card, a little smaller and lifted, so the subtitles don't sit on its text
+const UP = 'translate(540 100) scale(0.78) translate(-540 0)';
 const { Pill, Dark, camV, StudioV, wrap } = V;
 
 // H1: хук: $114 растёт, монеты
@@ -42,7 +44,7 @@ export const H1b: React.FC<ShotProps> = ({ t }) => (
     ))}
     <circle cx={800} cy={420} r={150} fill="#F4E9C6" />
     <circle cx={850} cy={390} r={140} fill="#070A1E" />
-    <Callout t={t} lines={['ЗА ОДНУ', 'НОЧЬ']} size={230} cy={1000} color="#FFFFFF" glow="#6A7CFF" shake={10} />
+    <Callout t={t} lines={['ЗА ОДНУ', 'НОЧЬ']} size={168} cy={1000} color="#FFFFFF" glow="#6A7CFF" shake={10} />
   </g>
 );
 
@@ -54,10 +56,10 @@ export const H2: React.FC<ShotProps> = ({ t }) => {
   return (
     <g>
       <rect x={0} y={0} width={1080} height={1920} fill="#050409" />
-      <g opacity={on ? 1 : 0.3} transform={`translate(${jx} 0)`}>
+      <g opacity={on ? 1 : 0.3} transform={`translate(${jx} 0) ${UP}`}>
         <P2.S20 t={100} len={176} f={0} />
       </g>
-      <g opacity={on ? 0.22 : 0} style={{ mixBlendMode: 'screen' }} transform={`translate(${-jx * 1.6} 0)`}>
+      <g opacity={on ? 0.22 : 0} style={{ mixBlendMode: 'screen' }} transform={`translate(${-jx * 1.6} 0) ${UP}`}>
         <P2.S20 t={100} len={176} f={0} />
       </g>
       {Array.from({ length: 8 }).map((_, i) => (
@@ -153,7 +155,10 @@ export const S19: React.FC<ShotProps> = ({ t, len, f }) => {
   const dim = clamp((t - 120) / 4);
   return (
     <g>
-      <P2.S20 t={t} len={len} f={f} />
+      <rect x={0} y={0} width={1080} height={1920} fill="#050409" />
+      <g transform={UP}>
+        <P2.S20 t={t} len={len} f={f} />
+      </g>
       <rect x={0} y={0} width={1080} height={1920} fill="#05040A" opacity={0.7 * dim} />
       <Callout t={t - 122} lines={['СОЗДАТЕЛЬ:']} size={118} cy={720} color="#FFFFFF" glow="#FF3344" shake={8} />
       <Callout t={t - 126} lines={['ТЫ']} size={420} cy={1010} color="#FF3B4E" glow="#FF1F3A" shake={16} />

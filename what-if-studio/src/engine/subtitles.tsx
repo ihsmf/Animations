@@ -52,10 +52,10 @@ export const Subtitles: React.FC<{ f: number; words: SubWord[]; fps?: number; cy
   const t = f - (c.a - 2);
   const pop = backOut(clamp(t / 6));
   const upper = c.words.map((x) => x.w.toUpperCase());
-  const unit = upper.reduce((s, w) => s + w.length * 0.8, 0) + (upper.length - 1) * 0.36;
+  const unit = upper.reduce((s, w) => s + w.length * 0.9, 0) + (upper.length - 1) * 0.55;
   const size = Math.min(88, maxW / unit);
-  const widths = upper.map((w) => w.length * 0.8 * size);
-  const total = widths.reduce((s, w) => s + w, 0) + (upper.length - 1) * 0.36 * size;
+  const widths = upper.map((w) => w.length * 0.9 * size);
+  const total = widths.reduce((s, w) => s + w, 0) + (upper.length - 1) * 0.55 * size;
   let x = -total / 2;
   return (
     <g transform={`translate(540 ${cy}) scale(${0.78 + 0.22 * pop}) rotate(${(1 - pop) * -2})`} opacity={clamp(t / 3)}>
@@ -67,7 +67,7 @@ export const Subtitles: React.FC<{ f: number; words: SubWord[]; fps?: number; cy
         const kick = active ? 1 + 0.16 * backOut(clamp((f - word.a) / 5)) : 1;
         const fill = active ? '#FFE14D' : emph ? '#FF7A2F' : spoken ? '#FFFFFF' : '#FFFFFFB0';
         const cx = x + widths[k] / 2;
-        x += widths[k] + 0.36 * size;
+        x += widths[k] + 0.55 * size;
         return (
           <g key={k} transform={`translate(${cx} 0) scale(${kick})`}>
             <text textAnchor="middle" y={size * 0.34} fontFamily={FONT.title} fontWeight={900} fontSize={size} fill={fill} stroke="#0B0612" strokeWidth={size * 0.2} strokeLinejoin="round" paintOrder="stroke" style={{ filter: active ? 'drop-shadow(0 0 18px #FFB800) drop-shadow(0 6px 0 #000A)' : 'drop-shadow(0 6px 0 #000A)' }}>
