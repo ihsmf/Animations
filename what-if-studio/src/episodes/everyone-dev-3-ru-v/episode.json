@@ -1,0 +1,551 @@
+{
+ "id": "EveryoneDev3RuV",
+ "slug": "everyone-dev-3-ru-v",
+ "topic": "Что, если все станут разработчиками Roblox с помощью ИИ? (Часть 3 из 5: Костюм)",
+ "title": [
+  "ЧАСТЬ 3 ИЗ 5",
+  "КОСТЮМ"
+ ],
+ "accent": "ЗОЛОТАЯ",
+ "power": {
+  "word": "one sentence",
+  "rule": "type one sentence into Roblox Studio and a finished game appears in seconds",
+  "look": "a glowing prompt box and a build-in of blocks; every screen on Earth lit"
+ },
+ "script": [
+  {
+   "beat": "0 hook: flash-forward",
+   "text": "[whispers] Он принёс контракт. И подпись на нём уже стояла. Твоя."
+  },
+  {
+   "beat": "1 the doorbell",
+   "text": "[excited] Накануне вечером. Ты считаешь деньги. И вдруг звонок в дверь. На пороге человек в костюме."
+  },
+  {
+   "beat": "1 we watch you",
+   "text": "[serious] Мы следим за твоими играми, говорит он. Тысяча игр за неделю. Так не бывает. Он смотрит на тебя так, будто знает тебя всю жизнь."
+  },
+  {
+   "beat": "4 the turn: one real fact",
+   "text": "Знаешь, сколько нужно, чтобы стать звездой Роблокса? В октябре две тысячи двадцать пятого одна игра собрала больше двадцати пяти миллионов игроков одновременно. Это правда."
+  },
+  {
+   "beat": "5 the offer",
+   "text": "[dramatic] Он хочет твою студию. Продай нам её, и мой ИИ будет делать сто игр в день. Тебе нужно только подписать."
+  },
+  {
+   "beat": "7 the cliffhanger",
+   "text": "[whispers] Ты берёшь ручку. Но в строке подпись уже стоит подпись. Твоя. Дата: завтра."
+  }
+ ],
+ "science": [
+  {
+   "claim": "В октябре 2025 года одна игра в Roblox собрала больше двадцати пяти миллионов игроков одновременно.",
+   "working": "Рекорд одной игры на платформе: Steal a Brainrot, 7 октября 2025, 25,4 млн одновременных игроков (в части источников 25,2 млн). Фраза «больше двадцати пяти миллионов» верна для обеих цифр.",
+   "source": "PocketGamer.biz, Steal a Brainrot becomes first game to surpass 25M concurrent players (Oct 2025); Roblox Newsroom, infrastructure for record-breaking experiences"
+  }
+ ],
+ "cast": [
+  "pipHood",
+  "mo",
+  "sis",
+  "mom",
+  "suit"
+ ],
+ "easter_eggs": [
+  "Лента копирует хит: «Укради печеньку», «Вырасти печеньку», «Укради вырощенную печеньку»",
+  "Курс вывода 0,0038 доллара за Robux на наклейке из части 1 теперь в расчёте",
+  "В карточке Костюма: «Создатель: ты»"
+ ],
+ "shots": [
+  {
+   "id": "H1",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 40,
+   "note": "хук: контракт на столе"
+  },
+  {
+   "id": "H2",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 50,
+   "note": "хук: строка подписи, подпись проявляется"
+  },
+  {
+   "id": "H3",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 16,
+   "note": "хук: ТВОЯ (красная вспышка)"
+  },
+  {
+   "id": "S1",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 30,
+   "note": "Накануне вечером: Pip за столом"
+  },
+  {
+   "id": "S2",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 40,
+   "note": "считаешь деньги"
+  },
+  {
+   "id": "S3",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 30,
+   "note": "звонок в дверь"
+  },
+  {
+   "id": "S4",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 34,
+   "note": "дверь открывается, человек в костюме"
+  },
+  {
+   "id": "S5",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 50,
+   "note": "Костюм: «Мы следим за твоими играми»"
+  },
+  {
+   "id": "S6",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 80,
+   "note": "тысяча игр за неделю"
+  },
+  {
+   "id": "S7",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 90,
+   "note": "Костюм смотрит, будто знает тебя всю жизнь"
+  },
+  {
+   "id": "S8",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 60,
+   "note": "Костюм показывает планшет: звезда Роблокса"
+  },
+  {
+   "id": "S9",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 90,
+   "note": "график: октябрь 2025, рекорд растёт"
+  },
+  {
+   "id": "S10",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 90,
+   "note": "25 400 000 игроков одновременно (акцент)"
+  },
+  {
+   "id": "S11",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 30,
+   "note": "Он хочет твою студию"
+  },
+  {
+   "id": "S11b",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 60,
+   "note": "ПРОДАЙ СТУДИЮ (акцент)"
+  },
+  {
+   "id": "S12",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 25,
+   "note": "100 игр в день (акцент)"
+  },
+  {
+   "id": "S12b",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 40,
+   "note": "тебе нужно только подписать"
+  },
+  {
+   "id": "S13",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 24,
+   "note": "ты берёшь ручку"
+  },
+  {
+   "id": "S14",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 60,
+   "note": "строка подписи: подпись уже стоит"
+  },
+  {
+   "id": "S15",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 16,
+   "note": "ТВОЯ (акцент)"
+  },
+  {
+   "id": "S16",
+   "size": "vertical",
+   "set": "mixed",
+   "key": 90,
+   "note": "ДАТА: ЗАВТРА, часть 3 из 5"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "H1",
+   "at": "Он"
+  },
+  {
+   "shot": "H2",
+   "at": "подпись"
+  },
+  {
+   "shot": "H3",
+   "at": "Твоя"
+  },
+  {
+   "shot": "S1",
+   "at": "Накануне"
+  },
+  {
+   "shot": "S2",
+   "at": "считаешь"
+  },
+  {
+   "shot": "S3",
+   "at": "звонок"
+  },
+  {
+   "shot": "S4",
+   "at": "пороге"
+  },
+  {
+   "shot": "S5",
+   "at": "Мы"
+  },
+  {
+   "shot": "S6",
+   "at": "Тысяча"
+  },
+  {
+   "shot": "S7",
+   "at": "Он"
+  },
+  {
+   "shot": "S8",
+   "at": "Знаешь"
+  },
+  {
+   "shot": "S9",
+   "at": "октябре"
+  },
+  {
+   "shot": "S10",
+   "at": "двадцати"
+  },
+  {
+   "shot": "S11",
+   "at": "Он"
+  },
+  {
+   "shot": "S11b",
+   "at": "Продай"
+  },
+  {
+   "shot": "S12",
+   "at": "сто"
+  },
+  {
+   "shot": "S12b",
+   "at": "Тебе"
+  },
+  {
+   "shot": "S13",
+   "at": "берёшь"
+  },
+  {
+   "shot": "S14",
+   "at": "строке"
+  },
+  {
+   "shot": "S15",
+   "at": "Твоя"
+  },
+  {
+   "shot": "S16",
+   "at": "Дата"
+  }
+ ],
+ "tail": 2.0,
+ "fx": [
+  {
+   "at": "H3",
+   "kind": "flash",
+   "color": "#FF3344",
+   "o": 0.5
+  },
+  {
+   "at": "H3",
+   "kind": "shake",
+   "len": 10,
+   "amp": 14
+  },
+  {
+   "at": "S3",
+   "kind": "flash",
+   "color": "#FFE9C0",
+   "o": 0.45
+  },
+  {
+   "at": "S4",
+   "kind": "flash",
+   "color": "#FFE9C0",
+   "o": 0.5
+  },
+  {
+   "at": "S10+30",
+   "kind": "flash",
+   "color": "#FFE14D",
+   "o": 0.3
+  },
+  {
+   "at": "S11b",
+   "kind": "flash",
+   "color": "#FF3344",
+   "o": 0.25
+  },
+  {
+   "at": "S15",
+   "kind": "flash",
+   "color": "#FF3344",
+   "o": 0.5
+  },
+  {
+   "at": "S15",
+   "kind": "shake",
+   "len": 10,
+   "amp": 14
+  },
+  {
+   "at": "S16",
+   "kind": "flash",
+   "color": "#FF3344",
+   "o": 0.35
+  }
+ ],
+ "voice": {
+  "id": "IKne3meq5aSn9XLyUdCD",
+  "model": "eleven_v3",
+  "settings": {
+   "stability": 0.25,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "use_speaker_boost": true
+  }
+ },
+ "gaps": {
+  "word": 0.09,
+  "comma": 0.12,
+  "sentence": 0.16,
+  "question": 0.3
+ },
+ "format": "vertical 1080x1920 (9:16), v2: hook, subtitles, callouts, v3 voice",
+ "sound": {
+  "clips": {
+   "room_tone": [
+    "quiet indoor room tone in the evening, faint distant city hum, no voices",
+    12.5
+   ],
+   "title_boom": [
+    "a cinematic whoosh rising into a deep boom impact",
+    1.6
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "build_pop": [
+    "many colourful toy blocks popping into place one after another, quick and satisfying, cartoon",
+    1.6
+   ],
+   "cash": [
+    "a cash register ka-ching with coins, short and bright",
+    0.7
+   ],
+   "glitch": [
+    "a short digital glitch, an electric buzz and crackle flickering like an unstable hologram",
+    1.5
+   ],
+   "paper_land": [
+    "a thick stack of paper sheets dropped flat on a wooden desk, a soft slap and rustle",
+    0.7
+   ],
+   "doorbell": [
+    "a classic two-tone doorbell ding dong in a quiet apartment, short",
+    1.2
+   ],
+   "door_open": [
+    "a wooden apartment door creaking open slowly, tense, short",
+    1.5
+   ],
+   "pen_scribble": [
+    "a pen scribbling a signature on paper, close up, short",
+    1.0
+   ],
+   "heartbeat": [
+    "a slow tense human heartbeat, two thumps, deep and close",
+    1.6
+   ],
+   "music": [
+    "upbeat quirky background music with pizzicato strings and light synth plucks, curious and playful, 120 bpm, no vocals",
+    26.0
+   ]
+  },
+  "events": [
+   [
+    "H1",
+    "paper_land",
+    0.3
+   ],
+   [
+    "H2",
+    "pen_scribble",
+    0.2
+   ],
+   [
+    "H3",
+    "drone_hit",
+    0.3
+   ],
+   [
+    "H3+4",
+    "title_boom",
+    0.3,
+    "peak"
+   ],
+   [
+    "S1",
+    "room_tone",
+    0.12,
+    "onset",
+    "S7"
+   ],
+   [
+    "S2+6",
+    "cash",
+    0.22
+   ],
+   [
+    "S3",
+    "doorbell",
+    0.35
+   ],
+   [
+    "S4",
+    "door_open",
+    0.25
+   ],
+   [
+    "S5",
+    "glitch",
+    0.18
+   ],
+   [
+    "S6+4",
+    "build_pop",
+    0.2
+   ],
+   [
+    "S7+10",
+    "heartbeat",
+    0.25
+   ],
+   [
+    "S9+4",
+    "counter_tick",
+    0.12,
+    "onset",
+    "S10"
+   ],
+   [
+    "S10+10",
+    "counter_tick",
+    0.14,
+    "onset",
+    "S11"
+   ],
+   [
+    "S11b",
+    "drone_hit",
+    0.2
+   ],
+   [
+    "S12+2",
+    "counter_tick",
+    0.12,
+    "onset",
+    "S12b"
+   ],
+   [
+    "S12b+4",
+    "paper_land",
+    0.25
+   ],
+   [
+    "S13",
+    "heartbeat",
+    0.25
+   ],
+   [
+    "S14+6",
+    "pen_scribble",
+    0.22
+   ],
+   [
+    "S15",
+    "drone_hit",
+    0.3
+   ],
+   [
+    "S16+6",
+    "title_boom",
+    0.35,
+    "peak"
+   ]
+  ],
+  "repeats": [],
+  "music": {
+   "clip": "music",
+   "from": "S1",
+   "until": "S8"
+  },
+  "levels": {
+   "sfx_lu": -3.5,
+   "music_lu": -9.5
+  }
+ }
+}
