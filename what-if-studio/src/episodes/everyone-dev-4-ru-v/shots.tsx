@@ -79,9 +79,9 @@ export const H2: React.FC<ShotProps> = ({ t, len }) => {
           <text y={330} textAnchor="middle" fontFamily={F} fontSize={40} fill={k ? '#FF7A8A' : '#9FD4FF'} letterSpacing={5}>{k ? 'КОПИЯ' : 'ОРИГИНАЛ'}</text>
         </g>
       ))}
-      <rect x={110} y={1420} width={860} height={26} rx={13} fill="#ffffff" opacity={0.14} />
-      <rect x={110} y={1420} width={860 * prog} height={26} rx={13} fill="#FF3344" />
-      <Callout t={t} lines={[`${sec.toFixed(0)} СЕК`]} size={170} cy={1260} color="#FF3B4E" glow="#FF1F3A" shake={6} />
+      <rect x={110} y={1470} width={860} height={26} rx={13} fill="#ffffff" opacity={0.14} />
+      <rect x={110} y={1470} width={860 * prog} height={26} rx={13} fill="#FF3344" />
+      <Callout t={t} lines={[`${sec.toFixed(0)} СЕК`]} size={150} cy={1170} color="#FF3B4E" glow="#FF1F3A" shake={6} />
     </g>
   );
 };
@@ -243,9 +243,9 @@ export const S8: React.FC<ShotProps> = ({ t }) => (
   <g>
     <rect x={0} y={0} width={1080} height={1920} fill="#08140E" />
     <circle cx={540} cy={860} r={720} fill="url(#g3cool)" opacity={0.25} style={{ mixBlendMode: 'screen' }} />
-    <path d="M 300 880 L 440 1010 L 700 720" stroke="#5CFF8A" strokeWidth={46} fill="none" strokeLinecap="round" strokeLinejoin="round" opacity={clamp(t / 6)} style={{ filter: 'drop-shadow(0 0 30px #18C95A)' }} />
-    <Callout t={t - 4} lines={['ЭТО ПРАВДА']} size={118} cy={1250} color="#5CFF8A" glow="#18C95A" shake={8} />
-    <text x={540} y={1400} textAnchor="middle" fontFamily={F} fontSize={30} fill="#9FD4B4" letterSpacing={3} opacity={clamp((t - 10) / 8)}>Roblox Cube 3D: 3D-модель по тексту</text>
+    <path d="M 300 720 L 440 850 L 700 560" stroke="#5CFF8A" strokeWidth={46} fill="none" strokeLinecap="round" strokeLinejoin="round" opacity={clamp(t / 6)} style={{ filter: 'drop-shadow(0 0 30px #18C95A)' }} />
+    <Callout t={t - 4} lines={['ЭТО ПРАВДА']} size={118} cy={1020} color="#5CFF8A" glow="#18C95A" shake={8} />
+    <text x={540} y={1150} textAnchor="middle" fontFamily={F} fontSize={30} fill="#9FD4B4" letterSpacing={3} opacity={clamp((t - 10) / 8)}>Roblox Cube 3D: 3D-модель по тексту</text>
   </g>
 );
 
